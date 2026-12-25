@@ -1,0 +1,21 @@
+# HALKALA - ELLE YAZILAN SORULAR
+# Başında # olan satırları oyun okumaz.
+#
+# Yeni soru için aşağıdaki kalıbı kopyala, satır başlarındaki # işaretlerini
+# sil ve doldur. Soruların arasına bir boş satır bırak.
+#
+# Yer: En üstte    -> Günün Sorusu olur, listenin en üstünde durur (günde en çok 2)
+# Yer: Kategoride  -> kendi kategorisinde normal soru gibi çıkar
+# Günde toplam en çok 4 soru yazabilirsin.
+#
+# Gün: 04.01.2027
+# Yer: En üstte
+# Soru: Sorun buraya, soru işaretiyle biter mi?
+# Açıklama: Bir cümle açıklama. İstersen bu satırı yazma.
+# Kategori: Kültür
+# Evet ihtimali: 60
+# Son cevap: 04.01.2027 20.00
+# Sonuç zamanı: 05.01.2027 12.00
+# Kaynak: Sonucun yazacağı resmî site
+# Bağlantı: https://ornek.com
+# Sonuç:
