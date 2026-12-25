@@ -1,0 +1,51 @@
+# Fırlatma listesini iki saatte bir indirir ve yalnızca "firlatma" dalındaki
+# firlatma.json dosyasına yazar. sorular.txt'nin durduğu main dalına dokunmaz.
+name: Fırlatma listesi
+on:
+  schedule:
+    - cron: '20 */2 * * *'
+  workflow_dispatch:
+# Kendi dosyasını yazabilmesi için gereken tek izin.
+permissions:
+  contents: write
+concurrency: firlatma
+jobs:
+  yaz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Listeyi indir ve yaz
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          kok=https://ll.thespacedevs.com/2.3.0/launches
+          indir() {
+            for bekle in 60 180 300 0; do
+              if curl -fsS -m 60 -A soru-kaynagi/1.0 "$1" -o "$2"; then return 0; fi
+              sleep "$bekle"
+            done
+            return 1
+          }
+          indir "$kok/previous/?limit=100&mode=list&ordering=-net" a.json
+          indir "$kok/previous/?limit=100&offset=100&mode=list&ordering=-net" b.json
+          indir "$kok/upcoming/?limit=20&mode=normal&ordering=net" c.json
+          jq -nc --slurpfile a a.json --slurpfile b b.json --slurpfile c c.json '{
+            zaman: (now | floor * 1000),
+            gecmis: [($a[0].results + $b[0].results)[] | {id, name, net, status: {abbrev: .status.abbrev}}],
+            siradaki: [$c[0].results[] | {id, name, net, status: {abbrev: .status.abbrev},
+              net_precision: {abbrev: .net_precision.abbrev}, mission: {type: .mission.type},
+              pad: {location: {name: .pad.location.name}}}]
+          }' > firlatma.json
+          test "$(jq '.gecmis | length' firlatma.json)" -ge 150
+          test "$(jq '.siradaki | length' firlatma.json)" -ge 5
+          yol="repos/$DEPO/contents/firlatma.json"
+          if ! gh api "repos/$DEPO/git/ref/heads/firlatma" >/dev/null 2>&1; then
+            ana=$(gh api "repos/$DEPO/git/ref/heads/main" --jq .object.sha)
+            gh api "repos/$DEPO/git/refs" -f ref=refs/heads/firlatma -f sha="$ana" >/dev/null
+          fi
+          sha=$(gh api "$yol?ref=firlatma" --jq .sha 2>/dev/null || true)
+          jq -n --rawfile m firlatma.json --arg sha "$sha" \
+            '{message: "Fırlatma listesi", branch: "firlatma", content: ($m | @base64)} + (if ($sha | length) == 40 then {sha: $sha} else {} end)' \
+            | gh api -X PUT "$yol" --input - >/dev/null
