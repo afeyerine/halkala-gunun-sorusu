@@ -32,3 +32,9 @@ Sonuç belli olunca `Sonuç:` satırına `Evet`, `Hayır` ya da `İptal` yaz ve 
 Sonuç zamanından 3 gün sonra hâlâ boşsa soru iptal olur, puanlar geri döner.
 
 Yayımlanmış bir sorunun yazısını değiştirme ve soruyu silme, iptal olur.
+
+## Fırlatma listesi
+
+`.github/workflows/firlatma.yml` 2 saatte bir herkese açık roket fırlatma listesini
+(Launch Library 2) okur ve `firlatma` dalındaki `firlatma.json` dosyasına yazar.
+`sorular.txt` dosyasına dokunmaz.
