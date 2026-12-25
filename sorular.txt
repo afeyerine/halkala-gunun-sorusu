@@ -19,3 +19,163 @@
 # Kaynak: Sonucun yazacağı resmî site
 # Bağlantı: https://ornek.com
 # Sonuç:
+
+Gün: 26.12.2026
+Yer: En üstte
+Soru: Avengers: Doomsday bu hafta sonu 450 bin seyirciyi geçer mi?
+Açıklama: Türkiye'deki 25-27 Aralık seyirci sayısına bakılır. Geçen hafta sonu 897.419 kişi izlemişti.
+Kategori: Gündem
+Evet ihtimali: 45
+Son cevap: 27.12.2026 15.00
+Sonuç zamanı: 28.12.2026 18.00
+Kaynak: Box Office Türkiye hafta sonu listesi
+Bağlantı: https://boxofficeturkiye.com
+Sonuç:
+
+Gün: 26.12.2026
+Yer: Kategoride
+Soru: Rafadan Tayfa: Gordion ilk hafta sonunda 400 bin seyirciyi geçer mi?
+Açıklama: 25-27 Aralık seyirci sayısına bakılır. Serinin önceki filmi toplamda 2,3 milyon kişiye ulaşmıştı.
+Kategori: Kültür
+Evet ihtimali: 50
+Son cevap: 27.12.2026 15.00
+Sonuç zamanı: 28.12.2026 18.00
+Kaynak: Box Office Türkiye hafta sonu listesi
+Bağlantı: https://boxofficeturkiye.com
+Sonuç:
+
+Gün: 26.12.2026
+Yer: Kategoride
+Soru: Benzin 31 Aralık'ta 77,40 TL'den ucuz olur mu?
+Açıklama: 31 Aralık sabahı İstanbul Avrupa Yakası Petrol Ofisi fiyatına bakılır. 25 Aralık'ta 77,40 TL idi.
+Kategori: Gündem
+Evet ihtimali: 40
+Son cevap: 29.12.2026 20.00
+Sonuç zamanı: 31.12.2026 12.00
+Kaynak: Petrol Ofisi güncel akaryakıt fiyatları
+Bağlantı: https://www.petrolofisi.com.tr/akaryakit-fiyatlari
+Zamanla azalsın: Evet
+Sonuç:
+
+Gün: 26.12.2026
+Yer: Kategoride
+Soru: Pazar günü Google'da Harry Potter, Avengers'tan çok aranır mı?
+Açıklama: Türkiye'de 27 Aralık günü Google Trends ortalaması yüksek olan kazanır.
+Kategori: Gündem
+Evet ihtimali: 60
+Son cevap: 26.12.2026 23.30
+Sonuç zamanı: 28.12.2026 12.00
+Kaynak: Google Trends, Türkiye, 27 Aralık 2026
+Bağlantı: https://trends.google.com/trends/explore?date=2026-12-27%202026-12-27&geo=TR&q=harry%20potter,avengers&hl=tr
+Sonuç:
+
+Gün: 27.12.2026
+Yer: En üstte
+Soru: Ömür Usta bu akşam 9 reytingi geçer mi?
+Açıklama: 27 Aralık Total reytingine bakılır. Geçen hafta 9,01 almıştı. Yeni bölüm yayınlanmazsa soru iptal olur.
+Kategori: Kültür
+Evet ihtimali: 50
+Son cevap: 27.12.2026 20.00
+Sonuç zamanı: 28.12.2026 13.00
+Kaynak: TİAK Total reyting listesi
+Bağlantı: https://reytingtv.com
+Sonuç:
+
+Gün: 27.12.2026
+Yer: En üstte
+Soru: M12 metrosu 1 Ocak'tan sonra da ücretsiz kalır mı?
+Açıklama: Ümraniye-Ataşehir-Göztepe hattında ücretsiz dönem 1 Ocak'a kadar duyuruldu. Uzatılırsa cevap Evet.
+Kategori: Gündem
+Evet ihtimali: 20
+Son cevap: 30.12.2026 20.00
+Sonuç zamanı: 01.01.2027 12.00
+Kaynak: İBB ve Metro İstanbul duyuruları
+Bağlantı: https://www.metro.istanbul
+Zamanla azalsın: Evet
+Sonuç:
+
+Gün: 27.12.2026
+Yer: Kategoride
+Soru: 2 Aile Arasında toplamda 2 milyon 950 bin seyirciyi geçer mi?
+Açıklama: 27 Aralık akşamına kadarki toplam seyirciye bakılır. 20 Aralık'ta 2.663.078 idi.
+Kategori: Kültür
+Evet ihtimali: 45
+Son cevap: 27.12.2026 20.00
+Sonuç zamanı: 28.12.2026 18.00
+Kaynak: Box Office Türkiye hafta sonu listesi
+Bağlantı: https://boxofficeturkiye.com
+Sonuç:
+
+Gün: 28.12.2026
+Yer: En üstte
+Soru: Uzak Şehir bu akşam 9,50 reytingi geçer mi?
+Açıklama: 28 Aralık Total reytingine bakılır. Geçen hafta 9,58 almıştı. Yeni bölüm yayınlanmazsa soru iptal olur.
+Kategori: Kültür
+Evet ihtimali: 50
+Son cevap: 28.12.2026 20.00
+Sonuç zamanı: 29.12.2026 13.00
+Kaynak: TİAK Total reyting listesi
+Bağlantı: https://reytingtv.com
+Sonuç:
+
+Gün: 28.12.2026
+Yer: Kategoride
+Soru: Motorin 2 Ocak'ta 90 TL'yi geçmiş olur mu?
+Açıklama: 2 Ocak sabahı İstanbul Avrupa Yakası Petrol Ofisi fiyatına bakılır. 25 Aralık'ta 89,20 TL idi.
+Kategori: Gündem
+Evet ihtimali: 50
+Son cevap: 31.12.2026 18.00
+Sonuç zamanı: 02.01.2027 12.00
+Kaynak: Petrol Ofisi güncel akaryakıt fiyatları
+Bağlantı: https://www.petrolofisi.com.tr/akaryakit-fiyatlari
+Zamanla azalsın: Evet
+Sonuç:
+
+Gün: 29.12.2026
+Yer: En üstte
+Soru: Susuz Yaz bu akşam 13 reytingi geçer mi?
+Açıklama: 29 Aralık Total reytingine bakılır. Geçen hafta 12,99 almıştı. Yeni bölüm yayınlanmazsa soru iptal olur.
+Kategori: Kültür
+Evet ihtimali: 50
+Son cevap: 29.12.2026 20.00
+Sonuç zamanı: 30.12.2026 13.00
+Kaynak: TİAK Total reyting listesi
+Bağlantı: https://reytingtv.com
+Sonuç:
+
+Gün: 30.12.2026
+Yer: En üstte
+Soru: Yılbaşı günü Google'da "kısır tarifi", "patates salatası"ndan çok aranır mı?
+Açıklama: Türkiye'de 31 Aralık günü Google Trends ortalaması yüksek olan kazanır.
+Kategori: Gündem
+Evet ihtimali: 50
+Son cevap: 30.12.2026 23.30
+Sonuç zamanı: 01.01.2027 14.00
+Kaynak: Google Trends, Türkiye, 31 Aralık 2026
+Bağlantı: https://trends.google.com/trends/explore?date=2026-12-31%202026-12-31&geo=TR&q=k%C4%B1s%C4%B1r%20tarifi,patates%20salatas%C4%B1&hl=tr
+Sonuç:
+
+Gün: 30.12.2026
+Yer: Kategoride
+Soru: Aralık ayı enflasyonu yüzde 0,80'i geçer mi?
+Açıklama: TÜİK'in 4 Ocak'ta açıklayacağı aylık tüketici fiyat artışına bakılır. Piyasanın beklentisi yüzde 0,79.
+Kategori: Ekonomi
+Evet ihtimali: 48
+Son cevap: 03.01.2027 22.00
+Sonuç zamanı: 04.01.2027 11.00
+Kaynak: TÜİK Tüketici Fiyat Endeksi bülteni
+Bağlantı: https://www.tuik.gov.tr
+Sonuç:
+
+Gün: 31.12.2026
+Yer: En üstte
+Soru: O Ses Türkiye Yılbaşı Özel, gecenin en çok izleneni olur mu?
+Açıklama: 31 Aralık Total listesinde birinci olursa Evet. O gece yayınlanmazsa soru iptal olur.
+Kategori: Kültür
+Evet ihtimali: 50
+Son cevap: 31.12.2026 20.00
+Sonuç zamanı: 02.01.2027 14.00
+Kaynak: TİAK Total reyting listesi
+Bağlantı: https://reytingtv.com
+Sonuç:
+
