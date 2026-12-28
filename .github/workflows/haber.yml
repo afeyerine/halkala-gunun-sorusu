@@ -1,0 +1,27 @@
+# sorular.txt değişince oyunun sunucusuna haber verir; sunucu dosyanın son
+# hâlini kendisi okur. Şifre yoktur: görev kendini GitHub'ın imzaladığı kısa
+# ömürlü kimlik belirteciyle tanıtır. Depodaki hiçbir dosyayı okumaz, yazmaz.
+name: Soru haberi
+on:
+  push:
+    branches: [main]
+    paths: [sorular.txt, .github/workflows/haber.yml]
+  workflow_dispatch:
+# Yalnızca kimlik belirteci alabilir.
+permissions:
+  id-token: write
+concurrency:
+  group: haber
+  cancel-in-progress: true
+jobs:
+  haber:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Haber ver
+        run: |
+          set -euo pipefail
+          jeton=$(curl -fsS --retry 3 -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=halkala-sorular" | jq -r .value)
+          echo "::add-mask::$jeton"
+          curl -fsS --retry 6 --retry-delay 5 -m 30 -X POST -H "Authorization: Bearer $jeton" https://halkala-sorular.halkalaapp.workers.dev/dosya-haber \
+            || echo "::warning::Haber gitmedi. Sunucu dosyaya 5 dakikada bir kendisi de bakar."

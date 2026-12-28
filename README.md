@@ -7,7 +7,7 @@ açıktır, içine şifre ya da özel bilgi yazma.
 
 1. `sorular.txt` dosyasını aç, kalem simgesine bas.
 2. Dosyadaki kalıbı kopyala, `#` işaretlerini sil, doldur.
-3. **Commit changes** düğmesine bas. Soru, günü geldiyse 15 dakika içinde çıkar.
+3. **Commit changes** düğmesine bas. Soru, günü geldiyse 1-2 dakikada çıkar.
 
 | Satır | Ne yazılır |
 |---|---|
@@ -32,6 +32,11 @@ Sonuç belli olunca `Sonuç:` satırına `Evet`, `Hayır` ya da `İptal` yaz ve 
 Sonuç zamanından 3 gün sonra hâlâ boşsa soru iptal olur, puanlar geri döner.
 
 Yayımlanmış bir sorunun yazısını değiştirme ve soruyu silme, iptal olur.
+
+## Değişikliği haber veren görev
+
+`.github/workflows/haber.yml`, `sorular.txt` değişince oyunun sunucusuna haber
+verir. Haber gitmezse sunucu dosyaya 5 dakikada bir kendisi de bakar.
 
 ## Fırlatma listesi
 
