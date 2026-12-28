@@ -1,5 +1,3 @@
-# Otomatik görev yazma denemesi: 28.12.2026
-
 # HALKALA - ELLE YAZILAN SORULAR
 # Başında # olan satırları oyun okumaz.
 #
