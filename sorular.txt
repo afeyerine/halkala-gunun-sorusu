@@ -79,7 +79,7 @@ Son cevap: 27.12.2026 20.00
 Sonuç zamanı: 28.12.2026 13.00
 Kaynak: TİAK Total reyting listesi
 Bağlantı: https://reytingtv.com
-Sonuç:
+Sonuç: Evet
 
 Gün: 27.12.2026
 Yer: En üstte
@@ -133,10 +133,10 @@ Sonuç:
 
 Gün: 29.12.2026
 Yer: En üstte
-Soru: Susuz Yaz bu akşam 13 reytingi geçer mi?
+Soru: Susuz Yaz bu akşam 14 reytingi geçer mi?
 Açıklama: 29 Aralık Total reytingine bakılır. Geçen hafta 12,99 almıştı. Yeni bölüm yayınlanmazsa soru iptal olur.
 Kategori: Kültür
-Evet ihtimali: 50
+Evet ihtimali: 45
 Son cevap: 29.12.2026 20.00
 Sonuç zamanı: 30.12.2026 13.00
 Kaynak: TİAK Total reytingi, Onedio reyting haberi
