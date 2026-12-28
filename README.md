@@ -16,15 +16,28 @@ açıktır, içine şifre ya da özel bilgi yazma.
 | Soru | En çok 110 harf |
 | Açıklama | Bir cümle, yazmasan da olur |
 | Kategori | Gündem, Ekonomi, Kültür, Trendler, Kapışma, Oyun ve Teknoloji, Uzay |
-| Evet ihtimali | 10 ile 90 arası bir sayı. Çarpan bundan hesaplanır. |
+| Evet ihtimali | 15 ile 85 arası bir sayı. Çarpan bundan hesaplanır. |
 | Son cevap | Gün ve saat, örnek `04.01.2027 20.00` |
 | Sonuç zamanı | Sonucun belli olacağı gün ve saat |
 | Kaynak | Sonuca nereden bakılacağı |
 | Bağlantı | `https://` ile başlar, yazmasan da olur |
 | Sonuç | Önce boş bırak |
 
-Günde en çok 4 soru yazılır. Uzay gibi kilitli bir kategoriye `Kategoride` yazılan
+Günde en çok 8 soru yazılır. Uzay gibi kilitli bir kategoriye `Kategoride` yazılan
 soruyu yalnızca o kategoriyi açanlar görür.
+
+## Fotoğraf ve rozet
+
+İstersen iki satır ekle: `Görsel: televizyon` ve `Rozet: yükseliş`. Yazmazsan ya da
+adı yanlış yazarsan soru yine yayınlanır, oyun uygun olanı kendisi seçer.
+Yayındaki soruda da değiştirebilirsin, soru iptal olmaz.
+
+- **Görsel:** müzik, konser, televizyon, yemek, sinema, futbol, basketbol, voleybol,
+  spor, benzin, metro, trafik, uçak, güneş, yağmur, kar, rüzgâr, alışveriş, dolar,
+  euro, döviz, altın, bitcoin, telefon, oyun, video, sosyal medya, ödül,
+  yılbaşı, şehir, okul, kitap, hayvan, uzay, internet
+- **Rozet:** kupa, yükseliş, düşüş, ilk 10, takvim, saat, para, yıldız, top, kalp,
+  oynat, ses çubukları, soru işareti
 
 ## Sonucu yazmak
 
