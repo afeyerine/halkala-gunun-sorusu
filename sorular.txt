@@ -114,8 +114,8 @@ Kategori: Kültür
 Evet ihtimali: 50
 Son cevap: 28.12.2026 20.00
 Sonuç zamanı: 29.12.2026 13.00
-Kaynak: TİAK Total reyting listesi
-Bağlantı: https://reytingtv.com
+Kaynak: TİAK Total reytingi, Onedio reyting haberi
+Bağlantı: https://onedio.com/reyting-haberleri
 Sonuç:
 
 Gün: 28.12.2026
@@ -201,6 +201,7 @@ Son cevap: 29.12.2026 12.00
 Sonuç zamanı: 30.12.2026 21.00
 Kaynak: Spotify Top 50 - Turkey listesi
 Bağlantı: https://open.spotify.com/playlist/37i9dQZEVXbIVYVBNw9D5K
+Kapat: Evet
 Sonuç:
 
 Gün: 28.12.2026
