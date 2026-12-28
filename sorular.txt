@@ -139,8 +139,8 @@ Kategori: Kültür
 Evet ihtimali: 50
 Son cevap: 29.12.2026 20.00
 Sonuç zamanı: 30.12.2026 13.00
-Kaynak: TİAK Total reyting listesi
-Bağlantı: https://reytingtv.com
+Kaynak: TİAK Total reytingi, Onedio reyting haberi
+Bağlantı: https://onedio.com/reyting-haberleri
 Sonuç:
 
 Gün: 30.12.2026
@@ -179,3 +179,86 @@ Kaynak: TİAK Total reyting listesi
 Bağlantı: https://reytingtv.com
 Sonuç:
 
+Gün: 27.12.2026
+Yer: Kategoride
+Soru: Daha 17 bu akşamki bölümüyle 7 reytingi geçer mi?
+Açıklama: 27 Aralık Total reytingine bakılır. Son iki hafta 7,03 ve 6,90 almıştı. Tam 7,00 gelirse cevap Hayır.
+Kategori: Kültür
+Evet ihtimali: 45
+Son cevap: 27.12.2026 23.55
+Sonuç zamanı: 28.12.2026 13.00
+Kaynak: TİAK Total reyting listesi
+Bağlantı: https://reytingtv.com
+Sonuç: Hayır
+
+Gün: 27.12.2026
+Yer: Kategoride
+Soru: manifest'in TRALALA'sı 30 Aralık'ta Spotify Türkiye'de ilk 8'de olur mu?
+Açıklama: 30 Aralık 21.00'de Spotify'ın Top 50 - Turkey listesine bakılır. 27 Aralık listesinde 10. sıradaydı.
+Kategori: Kültür
+Evet ihtimali: 45
+Son cevap: 29.12.2026 12.00
+Sonuç zamanı: 30.12.2026 21.00
+Kaynak: Spotify Top 50 - Turkey listesi
+Bağlantı: https://open.spotify.com/playlist/37i9dQZEVXbIVYVBNw9D5K
+Sonuç:
+
+Gün: 28.12.2026
+Yer: En üstte
+Soru: Medcezir 31 Aralık'ta da Spotify Türkiye'nin 1 numarası olur mu?
+Açıklama: BEGE ve Aleina'nın şarkısı 23 Aralık'tan beri zirvede. Sitedeki 31 Aralık tarihli listeye bakılır.
+Kategori: Kültür
+Evet ihtimali: 70
+Son cevap: 30.12.2026 20.00
+Sonuç zamanı: 31.12.2026 12.00
+Kaynak: Top 50 Türkiye, 31 Aralık listesi
+Bağlantı: https://top50turkiye.com/
+Sonuç:
+
+Gün: 28.12.2026
+Yer: Kategoride
+Soru: MasterChef Türkiye bu akşam reytingde ilk 10'a girer mi?
+Açıklama: 28 Aralık 20+ABC1 listesine bakılır. Geçen pazartesi 3,03 ile 10. sıradaydı. Yeni bölüm yayınlanmazsa soru iptal olur.
+Kategori: Kültür
+Evet ihtimali: 50
+Son cevap: 28.12.2026 19.00
+Sonuç zamanı: 29.12.2026 14.00
+Kaynak: Box Office Türkiye, 28 Aralık reyting haberi
+Bağlantı: https://boxofficeturkiye.com
+Sonuç:
+
+Gün: 28.12.2026
+Yer: Kategoride
+Soru: manifest'in TRALALA şarkısı çarşamba günü Spotify Türkiye'de ilk 8'e girer mi?
+Açıklama: Sitedeki 30 Aralık tarihli listeye bakılır. Şarkı 28 Aralık'ta 3 basamak çıkıp 10. oldu. 8. sıra da Evet sayılır.
+Kategori: Kültür
+Evet ihtimali: 45
+Son cevap: 29.12.2026 20.00
+Sonuç zamanı: 30.12.2026 12.00
+Kaynak: Top 50 Türkiye, 30 Aralık listesi
+Bağlantı: https://top50turkiye.com/
+Sonuç:
+
+Gün: 28.12.2026
+Yer: Kategoride
+Soru: Altı Üstü İstanbul bu akşam 6,50 reytingi geçer mi?
+Açıklama: 28 Aralık 20+ABC1 reytingine bakılır. Geçen hafta 6,43 almıştı. Yeni bölüm yayınlanmazsa soru iptal olur.
+Kategori: Kültür
+Evet ihtimali: 50
+Son cevap: 28.12.2026 20.00
+Sonuç zamanı: 29.12.2026 14.00
+Kaynak: Box Office Türkiye, 28 Aralık reyting haberi
+Bağlantı: https://boxofficeturkiye.com
+Sonuç:
+
+Gün: 27.12.2026
+Yer: Kategoride
+Soru: Yeraltı'nın 29. bölümü 30 Aralık Çarşamba yayınlanır mı?
+Açıklama: Yeni bölüm o akşam NOW'da yayınlanırsa cevap Evet. Tekrar ya da özet bölüm sayılmaz.
+Kategori: Kültür
+Evet ihtimali: 30
+Son cevap: 28.12.2026 12.00
+Sonuç zamanı: 30.12.2026 21.00
+Kaynak: NOW yayın akışı
+Bağlantı: https://www.nowtv.com.tr/Yeralti/izle
+Sonuç:
