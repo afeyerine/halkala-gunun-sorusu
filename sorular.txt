@@ -55,6 +55,7 @@ Sonuç zamanı: 31.12.2026 12.00
 Kaynak: Petrol Ofisi güncel akaryakıt fiyatları
 Bağlantı: https://www.petrolofisi.com.tr/akaryakit-fiyatlari
 Zamanla azalsın: Evet
+Kapat: Evet
 Sonuç:
 
 Gün: 26.12.2026
@@ -123,7 +124,7 @@ Yer: Kategoride
 Soru: Motorin 2 Ocak'ta 90 TL'yi geçmiş olur mu?
 Açıklama: 2 Ocak sabahı İstanbul Avrupa Yakası Petrol Ofisi fiyatına bakılır. 25 Aralık'ta 89,20 TL idi.
 Kategori: Gündem
-Evet ihtimali: 50
+Evet ihtimali: 30
 Son cevap: 31.12.2026 18.00
 Sonuç zamanı: 02.01.2027 12.00
 Kaynak: Petrol Ofisi güncel akaryakıt fiyatları
@@ -238,6 +239,7 @@ Son cevap: 29.12.2026 20.00
 Sonuç zamanı: 30.12.2026 12.00
 Kaynak: Top 50 Türkiye, 30 Aralık listesi
 Bağlantı: https://top50turkiye.com/
+Kapat: Evet
 Sonuç:
 
 Gün: 28.12.2026
