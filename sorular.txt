@@ -161,7 +161,7 @@ Yer: Kategoride
 Soru: Aralık ayı enflasyonu yüzde 0,70'i geçer mi?
 Açıklama: TÜİK'in 4 Ocak'ta açıklayacağı aylık tüketici fiyat artışına bakılır. Piyasanın beklentisi yüzde 0,69.
 Kategori: Ekonomi
-Evet ihtimali: 50
+Evet ihtimali: 60
 Son cevap: 03.01.2027 22.00
 Sonuç zamanı: 04.01.2027 11.00
 Kaynak: TÜİK Tüketici Fiyat Endeksi bülteni
