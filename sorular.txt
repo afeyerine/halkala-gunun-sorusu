@@ -117,7 +117,7 @@ Son cevap: 28.12.2026 20.00
 Sonuç zamanı: 29.12.2026 13.00
 Kaynak: TİAK Total reytingi, Onedio reyting haberi
 Bağlantı: https://onedio.com/reyting-haberleri
-Sonuç:
+Sonuç: Evet
 
 Gün: 28.12.2026
 Yer: Kategoride
@@ -227,7 +227,7 @@ Son cevap: 28.12.2026 19.00
 Sonuç zamanı: 29.12.2026 14.00
 Kaynak: Box Office Türkiye, 28 Aralık 20+ABC1 reyting haberi
 Bağlantı: https://boxofficeturkiye.com
-Sonuç:
+Sonuç: Evet
 
 Gün: 28.12.2026
 Yer: Kategoride
@@ -252,7 +252,7 @@ Son cevap: 28.12.2026 20.00
 Sonuç zamanı: 29.12.2026 14.00
 Kaynak: Box Office Türkiye, 28 Aralık 20+ABC1 reyting haberi
 Bağlantı: https://boxofficeturkiye.com
-Sonuç:
+Sonuç: Hayır
 
 Gün: 27.12.2026
 Yer: Kategoride
