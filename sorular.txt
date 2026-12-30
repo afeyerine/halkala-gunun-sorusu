@@ -167,7 +167,7 @@ Sonuç zamanı: 30.12.2026 21.00
 Kaynak: Spotify Top 50 - Turkey listesi
 Bağlantı: https://open.spotify.com/playlist/37i9dQZEVXbIVYVBNw9D5K
 Kapat: Evet
-Sonuç:
+Sonuç: Hayır
 
 Gün: 28.12.2026
 Yer: En üstte
@@ -205,7 +205,7 @@ Sonuç zamanı: 30.12.2026 12.00
 Kaynak: Top 50 Türkiye, 30 Aralık listesi
 Bağlantı: https://top50turkiye.com/
 Kapat: Evet
-Sonuç:
+Sonuç: Hayır
 
 Gün: 28.12.2026
 Yer: Kategoride
