@@ -173,7 +173,7 @@ Yer: En üstte
 Soru: O Ses Türkiye Yılbaşı Özel, gecenin en çok izleneni olur mu?
 Açıklama: 31 Aralık 20+ABC1 listesinde birinci olursa Evet. O gece yayınlanmazsa soru iptal olur.
 Kategori: Kültür
-Evet ihtimali: 50
+Evet ihtimali: 80
 Son cevap: 31.12.2026 20.00
 Sonuç zamanı: 02.01.2027 14.00
 Kaynak: Box Office Türkiye, 31 Aralık 20+ABC1 reyting haberi
@@ -315,7 +315,7 @@ Açıklama: 1 Ocak 20+ABC1 reytingine bakılır. Cuma ikincisi Kızılcık Şerb
 Kategori: Kültür
 Görsel: televizyon
 Rozet: yıldız
-Evet ihtimali: 50
+Evet ihtimali: 30
 Son cevap: 01.01.2027 20.00
 Sonuç zamanı: 02.01.2027 14.00
 Kaynak: Box Office Türkiye, 1 Ocak 20+ABC1 reyting haberi
