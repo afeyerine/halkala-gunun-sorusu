@@ -171,13 +171,13 @@ Sonuç:
 Gün: 31.12.2026
 Yer: En üstte
 Soru: O Ses Türkiye Yılbaşı Özel, gecenin en çok izleneni olur mu?
-Açıklama: 31 Aralık Total listesinde birinci olursa Evet. O gece yayınlanmazsa soru iptal olur.
+Açıklama: 31 Aralık 20+ABC1 listesinde birinci olursa Evet. O gece yayınlanmazsa soru iptal olur.
 Kategori: Kültür
 Evet ihtimali: 50
 Son cevap: 31.12.2026 20.00
 Sonuç zamanı: 02.01.2027 14.00
-Kaynak: TİAK Total reyting listesi
-Bağlantı: https://reytingtv.com
+Kaynak: Box Office Türkiye, 31 Aralık 20+ABC1 reyting haberi
+Bağlantı: https://boxofficeturkiye.com
 Sonuç:
 
 Gün: 27.12.2026
