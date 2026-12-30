@@ -343,7 +343,7 @@ Açıklama: Maç 31 Aralık 06.00'da (Türkiye saati). Sezon ortalaması 23,2 sa
 Kategori: Gündem
 Görsel: basketbol
 Rozet: yıldız
-Evet ihtimali: 40
+Evet ihtimali: 43
 Son cevap: 31.12.2026 05.30
 Sonuç zamanı: 31.12.2026 12.00
 Kaynak: NBA resmî maç istatistikleri
