@@ -1,0 +1,41 @@
+# Oyunun herkese açık soru listesini yarım saatte bir ve sorular.txt değişince
+# "veri" dalına kopyalar (veri.json, durum.json). Günlük görevler listeyi izin
+# istemeden buradan okur. main dalına dokunmaz, şifre kullanmaz.
+name: Canlı liste kopyası
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  push:
+    branches: [main]
+    paths: [sorular.txt, .github/workflows/veri.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: veri
+  cancel-in-progress: true
+jobs:
+  kopyala:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Değişikliğin oyuna geçmesini bekle
+        if: github.event_name == 'push'
+        run: sleep 90
+      - name: İndir ve "veri" dalına koy
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/veri" && cd "$RUNNER_TEMP/veri"
+          kok=https://halkala-sorular.halkalaapp.workers.dev
+          for ad in veri durum; do
+            curl -fsS --retry 5 --retry-delay 10 -m 40 "$kok/$([ $ad = veri ] && echo veri.json || echo durum)" | jq . > "$ad.json"
+          done
+          jq -e '.zaman and (.sorular | length > 0) and .sonuclar' veri.json >/dev/null
+          git init -q -b veri
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "Canlı liste kopyası"
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          git push -q --force "https://github.com/$GITHUB_REPOSITORY" veri

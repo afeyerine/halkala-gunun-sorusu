@@ -30,7 +30,7 @@ Son cevap: 27.12.2026 15.00
 Sonuç zamanı: 28.12.2026 18.00
 Kaynak: Box Office Türkiye hafta sonu listesi
 Bağlantı: https://boxofficeturkiye.com
-Sonuç:
+Sonuç: Hayır
 
 Gün: 26.12.2026
 Yer: Kategoride
@@ -42,7 +42,7 @@ Son cevap: 27.12.2026 15.00
 Sonuç zamanı: 28.12.2026 18.00
 Kaynak: Box Office Türkiye hafta sonu listesi
 Bağlantı: https://boxofficeturkiye.com
-Sonuç:
+Sonuç: Hayır
 
 Gün: 26.12.2026
 Yer: Kategoride
@@ -68,7 +68,7 @@ Son cevap: 26.12.2026 23.30
 Sonuç zamanı: 28.12.2026 12.00
 Kaynak: Google Trends, Türkiye, 27 Aralık 2026
 Bağlantı: https://trends.google.com/trends/explore?date=2026-12-27%202026-12-27&geo=TR&q=harry%20potter,avengers&hl=tr
-Sonuç:
+Sonuç: Evet
 
 Gün: 27.12.2026
 Yer: En üstte
@@ -105,7 +105,7 @@ Son cevap: 27.12.2026 20.00
 Sonuç zamanı: 28.12.2026 18.00
 Kaynak: Box Office Türkiye hafta sonu listesi
 Bağlantı: https://boxofficeturkiye.com
-Sonuç:
+Sonuç: İptal
 
 Gün: 28.12.2026
 Yer: En üstte
@@ -124,7 +124,7 @@ Yer: Kategoride
 Soru: Motorin 2 Ocak'ta 90 TL'yi geçmiş olur mu?
 Açıklama: 2 Ocak sabahı İstanbul Avrupa Yakası Petrol Ofisi fiyatına bakılır. 25 Aralık'ta 89,20 TL idi.
 Kategori: Gündem
-Evet ihtimali: 30
+Evet ihtimali: 15
 Son cevap: 31.12.2026 18.00
 Sonuç zamanı: 02.01.2027 12.00
 Kaynak: Petrol Ofisi güncel akaryakıt fiyatları
@@ -264,4 +264,74 @@ Son cevap: 28.12.2026 12.00
 Sonuç zamanı: 30.12.2026 21.00
 Kaynak: NOW yayın akışı
 Bağlantı: https://www.nowtv.com.tr/Yeralti/izle
+Sonuç: Evet
+
+Gün: 30.12.2026
+Yer: Kategoride
+Soru: Efes bu akşam basketbolda Barcelona'yı yener mi?
+Açıklama: EuroLeague maçı 20.30'da İstanbul'da. Efes'in 7, Barcelona'nın 9 galibiyeti var. Uzatma da sayılır.
+Kategori: Gündem
+Görsel: basketbol
+Rozet: kupa
+Evet ihtimali: 48
+Son cevap: 30.12.2026 20.00
+Sonuç zamanı: 30.12.2026 23.30
+Kaynak: EuroLeague resmî maç sonucu
+Bağlantı: https://www.euroleaguebasketball.net
+Sonuç:
+
+Gün: 30.12.2026
+Yer: Kategoride
+Soru: Edis'li "gözleri kapalı dans" videosu yarın da YouTube Türkiye'de 1 numara olur mu?
+Açıklama: 31 Aralık 12.00'de sitedeki genel trend listesine bakılır. CRUSH ve Edis'in illüzyon videosu bu sabah birinciydi.
+Kategori: Kültür
+Görsel: video
+Rozet: oynat
+Evet ihtimali: 45
+Son cevap: 30.12.2026 23.30
+Sonuç zamanı: 31.12.2026 12.00
+Kaynak: Kworb, YouTube Türkiye trend listesi
+Bağlantı: https://kworb.net/youtube/trending/tr.html
+Sonuç:
+
+Gün: 30.12.2026
+Yer: Kategoride
+Soru: Taşacak Bu Deniz, Hamal'ın başladığı akşam 10,50 reytingi geçer mi?
+Açıklama: 1 Ocak 20+ABC1 reytingine bakılır. Son iki hafta 9,82 ve 10,48 almıştı. Yeni bölüm yayınlanmazsa soru iptal olur.
+Kategori: Kültür
+Görsel: televizyon
+Rozet: yükseliş
+Evet ihtimali: 48
+Son cevap: 01.01.2027 20.00
+Sonuç zamanı: 02.01.2027 14.00
+Kaynak: Box Office Türkiye, 1 Ocak 20+ABC1 reyting haberi
+Bağlantı: https://boxofficeturkiye.com
+Sonuç:
+
+Gün: 30.12.2026
+Yer: Kategoride
+Soru: Oktay Kaynarca'nın yeni dizisi Hamal ilk bölümde 6,50 reytingi geçer mi?
+Açıklama: 1 Ocak 20+ABC1 reytingine bakılır. Cuma ikincisi Kızılcık Şerbeti geçen hafta 7,72 almıştı, bu hafta yok. Hamal yayınlanmazsa soru iptal olur.
+Kategori: Kültür
+Görsel: televizyon
+Rozet: yıldız
+Evet ihtimali: 50
+Son cevap: 01.01.2027 20.00
+Sonuç zamanı: 02.01.2027 14.00
+Kaynak: Box Office Türkiye, 1 Ocak 20+ABC1 reyting haberi
+Bağlantı: https://boxofficeturkiye.com
+Sonuç:
+
+Gün: 30.12.2026
+Yer: Kategoride
+Soru: 2 Aile Arasında pazar akşamına kadar 3 milyon 300 bin seyirciyi geçer mi?
+Açıklama: 3 Ocak akşamına kadarki toplam seyirciye bakılır. 27 Aralık'ta 3.062.073 idi.
+Kategori: Kültür
+Görsel: sinema
+Rozet: yükseliş
+Evet ihtimali: 60
+Son cevap: 31.12.2026 23.30
+Sonuç zamanı: 04.01.2027 18.00
+Kaynak: Box Office Türkiye film sayfası
+Bağlantı: https://boxofficeturkiye.com/film/2-aile-arasinda--2018360/box-office
 Sonuç:
