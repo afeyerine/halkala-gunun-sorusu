@@ -273,7 +273,7 @@ Açıklama: EuroLeague maçı 20.30'da İstanbul'da. Efes'in 7, Barcelona'nın 9
 Kategori: Gündem
 Görsel: basketbol
 Rozet: kupa
-Evet ihtimali: 48
+Evet ihtimali: 70
 Son cevap: 30.12.2026 20.00
 Sonuç zamanı: 30.12.2026 23.30
 Kaynak: EuroLeague resmî maç sonucu
