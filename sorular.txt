@@ -6,7 +6,7 @@
 #
 # Yer: En üstte    -> Günün Sorusu olur, listenin en üstünde durur (günde en çok 2)
 # Yer: Kategoride  -> kendi kategorisinde normal soru gibi çıkar
-# Günde toplam en çok 4 soru yazabilirsin.
+# Günde toplam en çok 8 soru yazabilirsin.
 #
 # Gün: 04.01.2027
 # Yer: En üstte
