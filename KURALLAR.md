@@ -10,7 +10,8 @@ Günlük görevler soru yazarken ve ihtimal hesaplarken bu listeye uyar.
 - **Reyting:** Bütün reyting soruları 20+ABC1 listesine göre yazılır. Eşik ve
   geçen haftanın rakamı da aynı listeden alınır.
 - **Maç kazanma:** Galibiyet sayısından tahmin edilmez. Maç öncesinde yayımlanan
-  kazanma beklentisine göre yazılır, favori belli olur.
+  kazanma beklentisine göre yazılır, favori belli olur. Rakibin gücü bu
+  beklentinin içindedir.
 - **Milli oyuncularımız (soru havuzunda):** Milli oyuncunun maçı olan gün, onunla
   ilgili soru sorulur (günde en çok 2, aynı oyuncuya aynı maçta en çok 2).
   - NBA: Alperen Şengün (Rockets), Tarık Biberoviç (Mavericks), Adem Bona (76ers).
@@ -19,8 +20,18 @@ Günlük görevler soru yazarken ve ihtimal hesaplarken bu listeye uyar.
   - Futbol: Arda Güler, Kenan Yıldız, Hakan Çalhanoğlu ve öteki milliler.
     Kalıplar: "gol atar mı?", "gol ya da asist yapar mı?"
   - İhtimal: son 10 maçta kaç kez olduğu ile sezon ortalaması birlikte hesaplanır.
-    Üst üste iki gece maç, rakip ve sakatlık haberi de hesaba katılır. İhtimal
-    15'in altındaysa (çoğu triple-double gibi) o soru sorulmaz ya da sayı değişir.
+    Sakatlık haberi ve üst üste iki gece maç da hesaba katılır. İhtimal 15'in
+    altındaysa (çoğu triple-double gibi) o soru sorulmaz ya da sayı değişir.
+  - Rakibin zorluğu her seferinde hesaba katılır:
+    1. Rakibin savunma sırasına ve maç başına yediği sayıya, oyuncunun mevkisine
+       karşı ne kadar sayı ve ribaunt verdiğine bak. Futbolda yediği gole bak.
+    2. Beklenen değeri buna göre oynat: beklenen = oyuncunun ortalaması x (rakibin
+       verdiği / lig ortalaması). Fark en çok yüzde 15 sayılır.
+    3. Oyuncunun bu rakibe karşı son maçları ve rakibin en iyi savunmacısının
+       oynayıp oynamadığı küçük düzeltme için kullanılır.
+    4. Takımı açık ara favoriyse maç erken kopabilir, süresi azalır: ihtimali
+       birkaç puan düşür.
+    Rakibin savunma rakamı bulunamazsa bu cevapta yazılır, uydurulmaz.
   - Oyuncunun hâlâ o takımda olduğu, sakat olmadığı ve maçın Türkiye saati
     kontrol edilir. Açıklamaya "Oynamazsa soru iptal olur." yazılır.
   - NBA maçları gece oynanır: Gün, akşamki tarih olur. Son cevap maçtan yarım saat
