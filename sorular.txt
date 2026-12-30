@@ -215,6 +215,7 @@ Son cevap: 30.12.2026 20.00
 Sonuç zamanı: 31.12.2026 12.00
 Kaynak: Top 50 Türkiye, 31 Aralık listesi
 Bağlantı: https://top50turkiye.com/
+Kapat: Evet
 Sonuç:
 
 Gün: 28.12.2026
@@ -273,7 +274,7 @@ Açıklama: EuroLeague maçı 20.30'da İstanbul'da. Efes'in 7, Barcelona'nın 9
 Kategori: Gündem
 Görsel: basketbol
 Rozet: kupa
-Evet ihtimali: 70
+Evet ihtimali: 60
 Son cevap: 30.12.2026 20.00
 Sonuç zamanı: 30.12.2026 23.30
 Kaynak: EuroLeague resmî maç sonucu
