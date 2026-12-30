@@ -142,7 +142,7 @@ Son cevap: 29.12.2026 20.00
 Sonuç zamanı: 30.12.2026 13.00
 Kaynak: TİAK Total reytingi, Onedio reyting haberi
 Bağlantı: https://onedio.com/reyting-haberleri
-Sonuç:
+Sonuç: Hayır
 
 Gün: 30.12.2026
 Yer: En üstte
