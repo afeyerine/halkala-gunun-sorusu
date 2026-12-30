@@ -58,30 +58,6 @@ Zamanla azalsın: Evet
 Kapat: Evet
 Sonuç:
 
-Gün: 26.12.2026
-Yer: Kategoride
-Soru: Pazar günü Google'da Harry Potter, Avengers'tan çok aranır mı?
-Açıklama: Türkiye'de 27 Aralık günü Google Trends ortalaması yüksek olan kazanır.
-Kategori: Gündem
-Evet ihtimali: 60
-Son cevap: 26.12.2026 23.30
-Sonuç zamanı: 28.12.2026 12.00
-Kaynak: Google Trends, Türkiye, 27 Aralık 2026
-Bağlantı: https://trends.google.com/trends/explore?date=2026-12-27%202026-12-27&geo=TR&q=harry%20potter,avengers&hl=tr
-Sonuç: Evet
-
-Gün: 27.12.2026
-Yer: En üstte
-Soru: Ömür Usta bu akşam 9 reytingi geçer mi?
-Açıklama: 27 Aralık Total reytingine bakılır. Geçen hafta 9,01 almıştı. Yeni bölüm yayınlanmazsa soru iptal olur.
-Kategori: Kültür
-Evet ihtimali: 50
-Son cevap: 27.12.2026 20.00
-Sonuç zamanı: 28.12.2026 13.00
-Kaynak: TİAK Total reyting listesi
-Bağlantı: https://reytingtv.com
-Sonuç: Evet
-
 Gün: 27.12.2026
 Yer: En üstte
 Soru: M12 metrosu 1 Ocak'tan sonra da ücretsiz kalır mı?
@@ -179,18 +155,6 @@ Sonuç zamanı: 02.01.2027 14.00
 Kaynak: Box Office Türkiye, 31 Aralık 20+ABC1 reyting haberi
 Bağlantı: https://boxofficeturkiye.com
 Sonuç:
-
-Gün: 27.12.2026
-Yer: Kategoride
-Soru: Daha 17 bu akşamki bölümüyle 7 reytingi geçer mi?
-Açıklama: 27 Aralık Total reytingine bakılır. Son iki hafta 7,03 ve 6,90 almıştı. Tam 7,00 gelirse cevap Hayır.
-Kategori: Kültür
-Evet ihtimali: 45
-Son cevap: 27.12.2026 23.55
-Sonuç zamanı: 28.12.2026 13.00
-Kaynak: TİAK Total reyting listesi
-Bağlantı: https://reytingtv.com
-Sonuç: Hayır
 
 Gün: 27.12.2026
 Yer: Kategoride
