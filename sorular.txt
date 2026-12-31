@@ -56,7 +56,7 @@ Kaynak: Petrol Ofisi güncel akaryakıt fiyatları
 Bağlantı: https://www.petrolofisi.com.tr/akaryakit-fiyatlari
 Zamanla azalsın: Evet
 Kapat: Evet
-Sonuç:
+Sonuç: Hayır
 
 Gün: 27.12.2026
 Yer: En üstte
@@ -69,7 +69,7 @@ Sonuç zamanı: 01.01.2027 12.00
 Kaynak: İBB ve Metro İstanbul duyuruları
 Bağlantı: https://www.metro.istanbul
 Zamanla azalsın: Evet
-Sonuç:
+Sonuç: Hayır
 
 Gün: 27.12.2026
 Yer: Kategoride
@@ -180,7 +180,7 @@ Sonuç zamanı: 31.12.2026 12.00
 Kaynak: Top 50 Türkiye, 31 Aralık listesi
 Bağlantı: https://top50turkiye.com/
 Kapat: Evet
-Sonuç:
+Sonuç: Evet
 
 Gün: 28.12.2026
 Yer: Kategoride
@@ -313,7 +313,7 @@ Son cevap: 31.12.2026 05.30
 Sonuç zamanı: 31.12.2026 12.00
 Kaynak: NBA resmî maç istatistikleri
 Bağlantı: https://www.nba.com
-Sonuç:
+Sonuç: Hayır
 
 Gün: 31.12.2026
 Yer: En üstte
