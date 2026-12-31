@@ -314,3 +314,87 @@ Sonuç zamanı: 31.12.2026 12.00
 Kaynak: NBA resmî maç istatistikleri
 Bağlantı: https://www.nba.com
 Sonuç:
+
+Gün: 31.12.2026
+Yer: En üstte
+Soru: Güneşli Günler yılbaşı gecesi 6,50 reytingi geçer mi?
+Açıklama: 31 Aralık 20+ABC1 reytingine bakılır. Geçen hafta 8,15 almıştı ama bu akşam karşısında O Ses Türkiye Yılbaşı var. Yeni bölüm yayınlanmazsa soru iptal olur.
+Kategori: Kültür
+Görsel: televizyon
+Rozet: yükseliş
+Evet ihtimali: 53
+Son cevap: 31.12.2026 20.00
+Sonuç zamanı: 02.01.2027 14.00
+Kaynak: Box Office Türkiye, 31 Aralık 20+ABC1 reyting haberi
+Bağlantı: https://boxofficeturkiye.com
+Sonuç:
+
+Gün: 31.12.2026
+Yer: Kategoride
+Soru: Fenerbahçe cumartesi günü basketbolda Galatasaray'ı yener mi?
+Açıklama: Basketbol Süper Ligi derbisi 2 Ocak 15.30'da Fenerbahçe'nin sahasında. Uzatma da sayılır. Maç oynanmazsa soru iptal olur.
+Kategori: Gündem
+Görsel: basketbol
+Rozet: kupa
+Evet ihtimali: 77
+Son cevap: 02.01.2027 15.00
+Sonuç zamanı: 02.01.2027 18.30
+Kaynak: Türkiye Basketbol Federasyonu resmî maç sonucu
+Bağlantı: https://www.tbf.org.tr
+Sonuç:
+
+Gün: 31.12.2026
+Yer: Kategoride
+Soru: Gonca Mualla yarın Spotify Türkiye'de ilk 3'e girer mi?
+Açıklama: Başar Keklik'in şarkısı 27 Aralık'ta 12. sıradaydı, bugün 4. oldu. Sitedeki 1 Ocak tarihli listeye bakılır. 3. sıra da Evet sayılır.
+Kategori: Kültür
+Görsel: müzik
+Rozet: ses çubukları
+Evet ihtimali: 62
+Son cevap: 31.12.2026 16.00
+Sonuç zamanı: 01.01.2027 12.00
+Kaynak: Top 50 Türkiye, 1 Ocak listesi
+Bağlantı: https://top50turkiye.com/turkiye/2027-01-01
+Sonuç:
+
+Gün: 31.12.2026
+Yer: Kategoride
+Soru: Rafadan Tayfa: Gordion yılbaşı hafta sonunda 180 bin seyirciyi geçer mi?
+Açıklama: Yalnızca 1-3 Ocak seyirci sayısına bakılır. İlk hafta sonunda 286.749 kişi izledi. Serinin önceki filmi ikinci hafta sonunda 237.582 seyirci almıştı.
+Kategori: Kültür
+Görsel: sinema
+Rozet: yıldız
+Evet ihtimali: 57
+Son cevap: 31.12.2026 23.30
+Sonuç zamanı: 04.01.2027 18.00
+Kaynak: Box Office Türkiye hafta sonu listesi
+Bağlantı: https://boxofficeturkiye.com
+Sonuç:
+
+Gün: 31.12.2026
+Yer: Kategoride
+Soru: Neşe Karaböcek cumartesi günü Spotify Türkiye'de ilk 15'e girer mi?
+Açıklama: "Beni Ellere Bıraktın" 27 Aralık'ta 27. sıradaydı, bugün 16. oldu. Sitedeki 2 Ocak tarihli listeye bakılır. 15. sıra da Evet sayılır.
+Kategori: Kültür
+Görsel: müzik
+Rozet: yükseliş
+Evet ihtimali: 67
+Son cevap: 01.01.2027 16.00
+Sonuç zamanı: 02.01.2027 12.00
+Kaynak: Top 50 Türkiye, 2 Ocak listesi
+Bağlantı: https://top50turkiye.com/turkiye/2027-01-02
+Sonuç:
+
+Gün: 31.12.2026
+Yer: Kategoride
+Soru: Bengü'nün "Saygımdan" videosu yarın da YouTube Türkiye'de ilk 10'da olur mu?
+Açıklama: 1 Ocak 12.00'de sitedeki genel trend listesine bakılır. Akustik video bu sabah 7. sıradaydı. 10. sıra da Evet sayılır.
+Kategori: Kültür
+Görsel: video
+Rozet: ilk 10
+Evet ihtimali: 40
+Son cevap: 31.12.2026 23.30
+Sonuç zamanı: 01.01.2027 12.00
+Kaynak: Kworb, YouTube Türkiye trend listesi
+Bağlantı: https://kworb.net/youtube/trending/tr.html
+Sonuç:
