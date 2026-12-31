@@ -397,4 +397,5 @@ Son cevap: 31.12.2026 23.30
 Sonuç zamanı: 01.01.2027 12.00
 Kaynak: Kworb, YouTube Türkiye trend listesi
 Bağlantı: https://kworb.net/youtube/trending/tr.html
+Kapat: Evet
 Sonuç:
