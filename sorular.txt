@@ -355,7 +355,7 @@ Son cevap: 31.12.2026 16.00
 Sonuç zamanı: 01.01.2027 12.00
 Kaynak: Top 50 Türkiye, 1 Ocak listesi
 Bağlantı: https://top50turkiye.com/turkiye/2027-01-01
-Sonuç:
+Sonuç: Evet
 
 Gün: 31.12.2026
 Yer: Kategoride
@@ -463,7 +463,7 @@ Açıklama: Şarkı 23 Aralık'tan beri ilk 3'te, bugün 3. sırada. Sitedeki 3 
 Kategori: Kültür
 Görsel: müzik
 Rozet: ses çubukları
-Evet ihtimali: 70
+Evet ihtimali: 80
 Son cevap: 01.01.2027 23.30
 Sonuç zamanı: 03.01.2027 12.00
 Kaynak: Top 50 Türkiye, 3 Ocak listesi
