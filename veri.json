@@ -1,0 +1,2005 @@
+{
+  "surum": 1,
+  "pay": 93,
+  "zaman": 1798917300000,
+  "sonrakiAnlik": null,
+  "sorular": [
+    {
+      "id": "r-gunun-20817-8rotf8vekf80",
+      "elle": true,
+      "soru": "Aralık ayı enflasyonu yüzde 0,70'i geçer mi?",
+      "aciklama": "TÜİK'in 4 Ocak'ta açıklayacağı aylık tüketici fiyat artışına bakılır. Piyasanın beklentisi yüzde 0,69.",
+      "neyeBakilir": "TÜİK Tüketici Fiyat Endeksi bülteni",
+      "kategori": "ekonomi",
+      "grup": "r-gunun-20817-8rotf8vekf80",
+      "cizim": "para",
+      "evet": 65,
+      "gelis": 1798578000000,
+      "sonKatilim": 1799002800000,
+      "sonucZamani": 1799049600000,
+      "kaynakAdi": "TÜİK Tüketici Fiyat Endeksi bülteni",
+      "kaynakLinki": "https://www.tuik.gov.tr",
+      "carpan": [
+        14,
+        27
+      ],
+      "iz": [
+        [
+          0,
+          16,
+          23
+        ],
+        [
+          1938,
+          19,
+          19
+        ],
+        [
+          5180,
+          14,
+          27
+        ]
+      ]
+    },
+    {
+      "evet": 17,
+      "gelis": 1798639200000,
+      "kaynakAdi": "Data provided by CoinMarketCap.com",
+      "kaynakLinki": "https://coinmarketcap.com",
+      "id": "r-gorur-euro-20817-1",
+      "soru": "Euro 4 Ocak 18.00’e kadar 55,20 TL’yi görür mü?",
+      "aciklama": "Fiyat hafta içi 09.00-18.00 arasında 15 dakikada bir güncellenir, resmî tatillerde güncellenmez. Güncellenen fiyat hedefteyse ya da üstündeyse cevap Evet. Süre bitene kadar öyle olmazsa Hayır. Gerekirse arada ek ölçüm yapılır.",
+      "neyeBakilir": "Sonuç: kayıtlı CoinMarketCap ölçümleri. Ölçüm olmayan saatlerde çarpan exchangerate.fun verisiyle hesaplanır.",
+      "kategori": "ekonomi",
+      "grup": "kur",
+      "cizim": "para",
+      "carpanKaynagi": "exchangerate.fun",
+      "carpanLinki": "https://www.exchangerate.fun",
+      "sonKatilim": 1798703100000,
+      "sonucZamani": 1799074800000,
+      "ipucu": "Bugün ölçülen en düşük değer 54,7883 TL, en yüksek 54,9695 TL.",
+      "guncel": 1798703100000,
+      "carpan": [
+        50,
+        11
+      ],
+      "iz": [
+        [
+          0,
+          20,
+          17
+        ],
+        [
+          15,
+          19,
+          19
+        ],
+        [
+          45,
+          16,
+          22
+        ],
+        [
+          60,
+          18,
+          20
+        ],
+        [
+          210,
+          27,
+          14
+        ],
+        [
+          250,
+          22,
+          16
+        ],
+        [
+          330,
+          23,
+          16
+        ],
+        [
+          370,
+          26,
+          15
+        ],
+        [
+          450,
+          29,
+          14
+        ],
+        [
+          490,
+          21,
+          17
+        ],
+        [
+          570,
+          40,
+          12
+        ],
+        [
+          730,
+          44,
+          12
+        ],
+        [
+          810,
+          37,
+          12
+        ],
+        [
+          850,
+          44,
+          12
+        ],
+        [
+          960,
+          50,
+          11
+        ],
+        [
+          975,
+          47,
+          12
+        ],
+        [
+          1020,
+          50,
+          11
+        ]
+      ],
+      "erken": true,
+      "canli": true,
+      "fiyat": "Son ölçüm: 54,8226 TL (31 Aralık 18.00)"
+    },
+    {
+      "evet": 18,
+      "gelis": 1798689900000,
+      "kaynakAdi": "Data provided by CoinMarketCap.com",
+      "kaynakLinki": "https://coinmarketcap.com",
+      "id": "r-gorur-BTC-20818-0",
+      "soru": "Bitcoin 3 Ocak 21.00’e kadar 52.500 doları görür mü?",
+      "aciklama": "Fiyat 5 dakikada bir güncellenir. Güncellenen fiyat hedefteyse ya da üstündeyse cevap Evet. Süre bitene kadar öyle olmazsa Hayır. Gerekirse arada ek ölçüm yapılır.",
+      "neyeBakilir": "Kayıtlı CoinMarketCap ölçümleri.",
+      "kategori": "ekonomi",
+      "grup": "kripto",
+      "cizim": "grafik",
+      "sonKatilim": 1798733400000,
+      "sonucZamani": 1798999200000,
+      "ipucu": "Bugün ölçülen en düşük değer 48.179 dolar, en yüksek 51.612 dolar.",
+      "guncel": 1798733400000,
+      "carpan": [
+        50,
+        11
+      ],
+      "iz": [
+        [
+          0,
+          19,
+          19
+        ],
+        [
+          25,
+          21,
+          17
+        ],
+        [
+          40,
+          19,
+          18
+        ],
+        [
+          50,
+          17,
+          20
+        ],
+        [
+          65,
+          18,
+          19
+        ],
+        [
+          80,
+          19,
+          18
+        ],
+        [
+          110,
+          18,
+          19
+        ],
+        [
+          135,
+          20,
+          17
+        ],
+        [
+          150,
+          19,
+          18
+        ],
+        [
+          165,
+          21,
+          17
+        ],
+        [
+          180,
+          24,
+          15
+        ],
+        [
+          195,
+          23,
+          16
+        ],
+        [
+          210,
+          20,
+          17
+        ],
+        [
+          225,
+          18,
+          19
+        ],
+        [
+          240,
+          20,
+          17
+        ],
+        [
+          255,
+          22,
+          16
+        ],
+        [
+          270,
+          21,
+          17
+        ],
+        [
+          285,
+          22,
+          16
+        ],
+        [
+          315,
+          24,
+          15
+        ],
+        [
+          370,
+          23,
+          16
+        ],
+        [
+          385,
+          26,
+          15
+        ],
+        [
+          400,
+          23,
+          16
+        ],
+        [
+          415,
+          25,
+          15
+        ],
+        [
+          430,
+          22,
+          16
+        ],
+        [
+          495,
+          24,
+          15
+        ],
+        [
+          535,
+          23,
+          16
+        ],
+        [
+          555,
+          24,
+          15
+        ],
+        [
+          575,
+          27,
+          14
+        ],
+        [
+          595,
+          24,
+          15
+        ],
+        [
+          620,
+          28,
+          14
+        ],
+        [
+          625,
+          24,
+          15
+        ],
+        [
+          645,
+          27,
+          14
+        ],
+        [
+          665,
+          36,
+          13
+        ],
+        [
+          695,
+          42,
+          12
+        ],
+        [
+          710,
+          50,
+          11
+        ]
+      ],
+      "erken": true,
+      "canli": true,
+      "fiyat": "Şu an: 47.262 dolar (22.15)"
+    },
+    {
+      "id": "r-gunun-20818-avk5fd4vpmnj",
+      "elle": true,
+      "soru": "Bengü'nün \"Saygımdan\" videosu yarın da YouTube Türkiye'de ilk 10'da olur mu?",
+      "aciklama": "1 Ocak 12.00'de sitedeki genel trend listesine bakılır. Akustik video bu sabah 7. sıradaydı. 10. sıra da Evet sayılır.",
+      "neyeBakilir": "Kworb, YouTube Türkiye trend listesi",
+      "kategori": "kultur",
+      "grup": "r-gunun-20818-avk5fd4vpmnj",
+      "cizim": "perde",
+      "evet": 40,
+      "gelis": 1798696017612,
+      "sonKatilim": 1798744688245,
+      "sonucZamani": 1798794000000,
+      "kaynakAdi": "Kworb, YouTube Türkiye trend listesi",
+      "kaynakLinki": "https://kworb.net/youtube/trending/tr.html",
+      "gorsel": "video",
+      "rozet": "ilk 10",
+      "carpan": [
+        23,
+        16
+      ],
+      "iz": [
+        [
+          0,
+          23,
+          16
+        ]
+      ],
+      "erken": true
+    },
+    {
+      "evet": 31,
+      "gelis": 1798708500000,
+      "kaynakAdi": "Data provided by CoinMarketCap.com",
+      "kaynakLinki": "https://coinmarketcap.com",
+      "id": "r-gorur-dolar-20818-0",
+      "soru": "Dolar 5 Ocak 18.00’e kadar 51,91 TL’yi görür mü?",
+      "aciklama": "Fiyat hafta içi 09.00-18.00 arasında 15 dakikada bir güncellenir, resmî tatillerde güncellenmez. Güncellenen fiyat hedefteyse ya da üstündeyse cevap Evet. Süre bitene kadar öyle olmazsa Hayır. Gerekirse arada ek ölçüm yapılır.",
+      "neyeBakilir": "Sonuç: kayıtlı CoinMarketCap ölçümleri. Ölçüm olmayan saatlerde çarpan exchangerate.fun verisiyle hesaplanır.",
+      "kategori": "ekonomi",
+      "grup": "kur",
+      "cizim": "para",
+      "carpanKaynagi": "exchangerate.fun",
+      "carpanLinki": "https://www.exchangerate.fun",
+      "sonKatilim": 1799150400000,
+      "sonucZamani": 1799161200000,
+      "ipucu": "Bugün ölçülen en düşük değer 51,8199 TL, en yüksek 51,8538 TL.",
+      "guncel": 1798917300000,
+      "carpan": [
+        30,
+        13
+      ],
+      "iz": [
+        [
+          0,
+          21,
+          17
+        ],
+        [
+          15,
+          40,
+          12
+        ],
+        [
+          30,
+          50,
+          11
+        ],
+        [
+          45,
+          36,
+          13
+        ],
+        [
+          60,
+          40,
+          12
+        ],
+        [
+          75,
+          36,
+          13
+        ],
+        [
+          90,
+          28,
+          14
+        ],
+        [
+          105,
+          36,
+          13
+        ],
+        [
+          120,
+          21,
+          17
+        ],
+        [
+          135,
+          36,
+          13
+        ],
+        [
+          150,
+          28,
+          14
+        ],
+        [
+          165,
+          36,
+          13
+        ],
+        [
+          180,
+          40,
+          12
+        ],
+        [
+          195,
+          36,
+          13
+        ],
+        [
+          240,
+          50,
+          11
+        ],
+        [
+          255,
+          29,
+          14
+        ],
+        [
+          285,
+          42,
+          12
+        ],
+        [
+          300,
+          30,
+          13
+        ],
+        [
+          315,
+          21,
+          17
+        ],
+        [
+          330,
+          40,
+          12
+        ],
+        [
+          345,
+          28,
+          14
+        ],
+        [
+          415,
+          33,
+          13
+        ],
+        [
+          495,
+          28,
+          14
+        ],
+        [
+          535,
+          36,
+          13
+        ],
+        [
+          615,
+          28,
+          14
+        ],
+        [
+          775,
+          30,
+          13
+        ]
+      ],
+      "canli": true,
+      "fiyat": "Son ölçüm: 51,8429 TL (31 Aralık 18.00)"
+    },
+    {
+      "evet": 18,
+      "gelis": 1798711200000,
+      "kaynakAdi": "Data provided by CoinMarketCap.com",
+      "kaynakLinki": "https://coinmarketcap.com",
+      "id": "r-gorur-euro-20818-1",
+      "soru": "Euro 4 Ocak 18.00’e kadar 55,10 TL’yi görür mü?",
+      "aciklama": "Fiyat hafta içi 09.00-18.00 arasında 15 dakikada bir güncellenir, resmî tatillerde güncellenmez. Güncellenen fiyat hedefteyse ya da üstündeyse cevap Evet. Süre bitene kadar öyle olmazsa Hayır. Gerekirse arada ek ölçüm yapılır.",
+      "neyeBakilir": "Sonuç: kayıtlı CoinMarketCap ölçümleri. Ölçüm olmayan saatlerde çarpan exchangerate.fun verisiyle hesaplanır.",
+      "kategori": "ekonomi",
+      "grup": "kur",
+      "cizim": "para",
+      "carpanKaynagi": "exchangerate.fun",
+      "carpanLinki": "https://www.exchangerate.fun",
+      "sonKatilim": 1798728300000,
+      "sonucZamani": 1799074800000,
+      "ipucu": "Bugün ölçülen en düşük değer 54,7592 TL, en yüksek 54,9662 TL.",
+      "guncel": 1798728300000,
+      "carpan": [
+        50,
+        11
+      ],
+      "iz": [
+        [
+          0,
+          20,
+          18
+        ],
+        [
+          15,
+          24,
+          15
+        ],
+        [
+          30,
+          26,
+          15
+        ],
+        [
+          45,
+          21,
+          17
+        ],
+        [
+          60,
+          28,
+          14
+        ],
+        [
+          90,
+          30,
+          13
+        ],
+        [
+          105,
+          32,
+          13
+        ],
+        [
+          120,
+          36,
+          13
+        ],
+        [
+          150,
+          40,
+          12
+        ],
+        [
+          180,
+          36,
+          13
+        ],
+        [
+          195,
+          50,
+          11
+        ],
+        [
+          255,
+          40,
+          12
+        ],
+        [
+          270,
+          50,
+          11
+        ]
+      ],
+      "erken": true,
+      "canli": true,
+      "fiyat": "Son ölçüm: 54,8226 TL (31 Aralık 18.00)"
+    },
+    {
+      "evet": 17,
+      "gelis": 1798784400000,
+      "kaynakAdi": "Data provided by CoinMarketCap.com",
+      "kaynakLinki": "https://coinmarketcap.com",
+      "id": "r-gorur-PAXG-20819-0",
+      "soru": "PAX Gold 3 Ocak 21.00’e kadar 3.575 doları görür mü?",
+      "aciklama": "Altına bağlı bir coin, 1 ons altını temsil eder. Fiyat 5 dakikada bir güncellenir. Güncellenen fiyat hedefteyse ya da üstündeyse cevap Evet. Süre bitene kadar öyle olmazsa Hayır. Gerekirse arada ek ölçüm yapılır.",
+      "neyeBakilir": "Kayıtlı CoinMarketCap ölçümleri.",
+      "kategori": "ekonomi",
+      "grup": "altin",
+      "cizim": "grafik",
+      "sonKatilim": 1798839000000,
+      "sonucZamani": 1798999200000,
+      "ipucu": "Bugün ölçülen en düşük değer 3.549,01 dolar, en yüksek 3.555,50 dolar.",
+      "guncel": 1798839000000,
+      "carpan": [
+        50,
+        11
+      ],
+      "iz": [
+        [
+          0,
+          19,
+          18
+        ],
+        [
+          85,
+          20,
+          17
+        ],
+        [
+          220,
+          21,
+          17
+        ],
+        [
+          290,
+          22,
+          16
+        ],
+        [
+          400,
+          24,
+          15
+        ],
+        [
+          480,
+          25,
+          15
+        ],
+        [
+          500,
+          28,
+          14
+        ],
+        [
+          610,
+          31,
+          13
+        ],
+        [
+          730,
+          33,
+          13
+        ],
+        [
+          790,
+          37,
+          12
+        ],
+        [
+          850,
+          40,
+          12
+        ],
+        [
+          880,
+          49,
+          11
+        ],
+        [
+          900,
+          50,
+          11
+        ]
+      ],
+      "erken": true,
+      "canli": true,
+      "fiyat": "Şu an: 3.530,55 dolar (22.15)"
+    },
+    {
+      "evet": 15,
+      "gelis": 1798823400000,
+      "kaynakAdi": "Data provided by CoinMarketCap.com",
+      "kaynakLinki": "https://coinmarketcap.com",
+      "id": "r-gorur-ETH-20819-0",
+      "soru": "Ethereum 4 Ocak 21.00’e kadar 1.670 doları görür mü?",
+      "aciklama": "Fiyat 5 dakikada bir güncellenir. Güncellenen fiyat hedefteyse ya da üstündeyse cevap Evet. Süre bitene kadar öyle olmazsa Hayır. Gerekirse arada ek ölçüm yapılır.",
+      "neyeBakilir": "Kayıtlı CoinMarketCap ölçümleri.",
+      "kategori": "ekonomi",
+      "grup": "kripto",
+      "cizim": "grafik",
+      "sonKatilim": 1798838700000,
+      "sonucZamani": 1799085600000,
+      "ipucu": "Bugün ölçülen en düşük değer 1.584,61 dolar, en yüksek 1.624,04 dolar.",
+      "guncel": 1798838700000,
+      "carpan": [
+        50,
+        11
+      ],
+      "iz": [
+        [
+          0,
+          20,
+          18
+        ],
+        [
+          10,
+          21,
+          17
+        ],
+        [
+          45,
+          23,
+          16
+        ],
+        [
+          65,
+          25,
+          15
+        ],
+        [
+          125,
+          27,
+          14
+        ],
+        [
+          195,
+          30,
+          13
+        ],
+        [
+          225,
+          33,
+          13
+        ],
+        [
+          240,
+          47,
+          12
+        ],
+        [
+          250,
+          50,
+          11
+        ]
+      ],
+      "erken": true,
+      "canli": true,
+      "fiyat": "Şu an: 1.502,03 dolar (22.15)"
+    },
+    {
+      "evet": 78,
+      "gelis": 1798862700000,
+      "kaynakAdi": "Data provided by CoinMarketCap.com",
+      "kaynakLinki": "https://coinmarketcap.com",
+      "id": "r-gorur-BTC-20820-0",
+      "soru": "Bitcoin 4 Ocak 21.00’e kadar 46.000 doların altına iner mi?",
+      "aciklama": "Fiyat 5 dakikada bir güncellenir. Güncellenen fiyat hedefteyse ya da altındaysa cevap Evet. Süre bitene kadar öyle olmazsa Hayır. Gerekirse arada ek ölçüm yapılır.",
+      "neyeBakilir": "Kayıtlı CoinMarketCap ölçümleri.",
+      "kategori": "ekonomi",
+      "grup": "kripto",
+      "cizim": "grafik",
+      "sonKatilim": 1798904400000,
+      "sonucZamani": 1799085600000,
+      "ipucu": "Bugün ölçülen en düşük değer 46.521 dolar, en yüksek 48.771 dolar.",
+      "guncel": 1798904400000,
+      "carpan": [
+        12,
+        42
+      ],
+      "iz": [
+        [
+          0,
+          21,
+          17
+        ],
+        [
+          10,
+          20,
+          18
+        ],
+        [
+          35,
+          18,
+          19
+        ],
+        [
+          55,
+          17,
+          20
+        ],
+        [
+          70,
+          18,
+          19
+        ],
+        [
+          85,
+          16,
+          23
+        ],
+        [
+          105,
+          15,
+          24
+        ],
+        [
+          110,
+          18,
+          20
+        ],
+        [
+          125,
+          16,
+          22
+        ],
+        [
+          130,
+          18,
+          19
+        ],
+        [
+          145,
+          17,
+          20
+        ],
+        [
+          160,
+          16,
+          22
+        ],
+        [
+          180,
+          18,
+          20
+        ],
+        [
+          200,
+          19,
+          19
+        ],
+        [
+          210,
+          16,
+          22
+        ],
+        [
+          225,
+          16,
+          23
+        ],
+        [
+          240,
+          17,
+          21
+        ],
+        [
+          270,
+          16,
+          22
+        ],
+        [
+          295,
+          17,
+          20
+        ],
+        [
+          310,
+          18,
+          19
+        ],
+        [
+          355,
+          17,
+          20
+        ],
+        [
+          370,
+          19,
+          18
+        ],
+        [
+          380,
+          22,
+          16
+        ],
+        [
+          395,
+          21,
+          17
+        ],
+        [
+          425,
+          22,
+          16
+        ],
+        [
+          455,
+          21,
+          17
+        ],
+        [
+          490,
+          22,
+          16
+        ],
+        [
+          505,
+          19,
+          18
+        ],
+        [
+          550,
+          18,
+          19
+        ],
+        [
+          560,
+          20,
+          17
+        ],
+        [
+          585,
+          19,
+          18
+        ],
+        [
+          590,
+          17,
+          21
+        ],
+        [
+          605,
+          16,
+          23
+        ],
+        [
+          630,
+          16,
+          22
+        ],
+        [
+          645,
+          15,
+          24
+        ],
+        [
+          680,
+          12,
+          42
+        ]
+      ],
+      "erken": true,
+      "canli": true,
+      "fiyat": "Şu an: 47.262 dolar (22.15)"
+    },
+    {
+      "evet": 46,
+      "gelis": 1798863600000,
+      "kaynakAdi": "Data provided by CoinMarketCap.com",
+      "kaynakLinki": "https://coinmarketcap.com",
+      "id": "r-gorur-PAXG-20820-0",
+      "soru": "PAX Gold 4 Ocak 21.00’e kadar 3.555 doları görür mü?",
+      "aciklama": "Altına bağlı bir coin, 1 ons altını temsil eder. Fiyat 5 dakikada bir güncellenir. Güncellenen fiyat hedefteyse ya da üstündeyse cevap Evet. Süre bitene kadar öyle olmazsa Hayır. Gerekirse arada ek ölçüm yapılır.",
+      "neyeBakilir": "Kayıtlı CoinMarketCap ölçümleri.",
+      "kategori": "ekonomi",
+      "grup": "altin",
+      "cizim": "grafik",
+      "sonKatilim": 1799074800000,
+      "sonucZamani": 1799085600000,
+      "ipucu": "Bugün ölçülen en düşük değer 3.525,77 dolar, en yüksek 3.549,77 dolar.",
+      "guncel": 1798917300000,
+      "carpan": [
+        20,
+        17
+      ],
+      "iz": [
+        [
+          0,
+          18,
+          19
+        ],
+        [
+          30,
+          19,
+          18
+        ],
+        [
+          45,
+          18,
+          19
+        ],
+        [
+          70,
+          19,
+          18
+        ],
+        [
+          90,
+          20,
+          17
+        ],
+        [
+          105,
+          19,
+          18
+        ],
+        [
+          120,
+          18,
+          20
+        ],
+        [
+          160,
+          18,
+          19
+        ],
+        [
+          175,
+          19,
+          18
+        ],
+        [
+          190,
+          18,
+          20
+        ],
+        [
+          215,
+          19,
+          18
+        ],
+        [
+          265,
+          21,
+          17
+        ],
+        [
+          285,
+          20,
+          18
+        ],
+        [
+          320,
+          19,
+          18
+        ],
+        [
+          340,
+          20,
+          17
+        ],
+        [
+          360,
+          19,
+          18
+        ],
+        [
+          425,
+          18,
+          20
+        ],
+        [
+          440,
+          19,
+          19
+        ],
+        [
+          485,
+          17,
+          21
+        ],
+        [
+          500,
+          16,
+          22
+        ],
+        [
+          505,
+          18,
+          19
+        ],
+        [
+          520,
+          17,
+          20
+        ],
+        [
+          550,
+          16,
+          22
+        ],
+        [
+          575,
+          17,
+          20
+        ],
+        [
+          590,
+          19,
+          18
+        ],
+        [
+          605,
+          20,
+          18
+        ],
+        [
+          640,
+          21,
+          17
+        ],
+        [
+          655,
+          22,
+          16
+        ],
+        [
+          670,
+          24,
+          15
+        ],
+        [
+          695,
+          21,
+          17
+        ],
+        [
+          715,
+          19,
+          18
+        ],
+        [
+          725,
+          22,
+          16
+        ],
+        [
+          740,
+          24,
+          15
+        ],
+        [
+          785,
+          23,
+          16
+        ],
+        [
+          810,
+          21,
+          17
+        ],
+        [
+          825,
+          22,
+          16
+        ],
+        [
+          855,
+          21,
+          17
+        ],
+        [
+          875,
+          19,
+          18
+        ],
+        [
+          890,
+          20,
+          17
+        ]
+      ],
+      "canli": true,
+      "fiyat": "Şu an: 3.530,55 dolar (22.15)"
+    },
+    {
+      "id": "r-gunun-20820-1c6dlt3ner0af",
+      "elle": true,
+      "soru": "\"Minecraft AMA Kelime Medeniyeti\" videosu yarın da YouTube Türkiye'de ilk 10'da olur mu?",
+      "aciklama": "3 Ocak 12.00'de sitedeki genel trend listesine bakılır. Video bu sabah listeye 2. sıradan girdi. 10. sıra da Evet sayılır.",
+      "neyeBakilir": "Kworb, YouTube Türkiye trend listesi",
+      "kategori": "kultur",
+      "grup": "r-gunun-20820-1c6dlt3ner0af",
+      "cizim": "perde",
+      "evet": 39,
+      "gelis": 1798869695793,
+      "sonKatilim": 1798921800000,
+      "sonucZamani": 1798966800000,
+      "kaynakAdi": "Kworb, YouTube Türkiye trend listesi",
+      "kaynakLinki": "https://kworb.net/youtube/trending/tr.html",
+      "gorsel": "video",
+      "rozet": "oynat",
+      "carpan": [
+        24,
+        15
+      ],
+      "iz": [
+        [
+          0,
+          23,
+          16
+        ],
+        [
+          768,
+          24,
+          15
+        ]
+      ]
+    },
+    {
+      "id": "r-gunun-20820-1vt2cpx1jzck53",
+      "elle": true,
+      "soru": "Gonca Mualla salı günü Spotify Türkiye'de 1 numara olur mu?",
+      "aciklama": "Başar Keklik'in şarkısı bugün 2. sırada. Zirvede 11 gündür Medcezir var. Sitedeki 5 Ocak tarihli listeye bakılır.",
+      "neyeBakilir": "Top 50 Türkiye, 5 Ocak listesi",
+      "kategori": "kultur",
+      "grup": "r-gunun-20820-1vt2cpx1jzck53",
+      "cizim": "perde",
+      "evet": 25,
+      "gelis": 1798869695793,
+      "sonKatilim": 1798917462414,
+      "sonucZamani": 1799139600000,
+      "kaynakAdi": "Top 50 Türkiye, 5 Ocak listesi",
+      "kaynakLinki": "https://top50turkiye.com/turkiye/2027-01-05",
+      "gorsel": "müzik",
+      "rozet": "yükseliş",
+      "carpan": [
+        37,
+        12
+      ],
+      "iz": [
+        [
+          0,
+          37,
+          12
+        ]
+      ],
+      "erken": true
+    },
+    {
+      "id": "r-gunun-20820-dlcvnefxhypm",
+      "elle": true,
+      "soru": "Alperen'in takımı Rockets pazar gecesi Cavaliers'ı yener mi?",
+      "aciklama": "NBA basketbol maçı 4 Ocak 03.00'te (Türkiye saati) Houston'da. Rockets 22, Cavaliers 16 maç kazandı. Uzatma da sayılır. Maç oynanmazsa soru iptal olur.",
+      "neyeBakilir": "NBA resmî maç sonucu",
+      "kategori": "gundem",
+      "grup": "r-gunun-20820-dlcvnefxhypm",
+      "cizim": "yol",
+      "evet": 73,
+      "gelis": 1798869695793,
+      "sonKatilim": 1799019000000,
+      "sonucZamani": 1799053200000,
+      "kaynakAdi": "NBA resmî maç sonucu",
+      "kaynakLinki": "https://www.nba.com",
+      "gorsel": "basketbol",
+      "rozet": "kupa",
+      "carpan": [
+        13,
+        34
+      ],
+      "iz": [
+        [
+          0,
+          13,
+          34
+        ]
+      ]
+    },
+    {
+      "id": "r-gunun-20820-31ip8r1uosip",
+      "elle": true,
+      "gunun": true,
+      "soru": "MasterChef finalinde Bahar, Muhammed'i yenip şampiyon olur mu?",
+      "aciklama": "Final 6 Ocak Çarşamba akşamı TV8'de canlı. İkisinin birlikte yarıştığı son dört gecede Muhammed 250, Bahar 248 puan topladı. Final 6 Ocak'ta yapılmazsa soru iptal olur.",
+      "neyeBakilir": "TV8, MasterChef Türkiye final sonucu",
+      "kategori": "kultur",
+      "grup": "r-gunun-20820-31ip8r1uosip",
+      "cizim": "perde",
+      "evet": 49,
+      "gelis": 1798880400000,
+      "sonKatilim": 1799253000000,
+      "sonucZamani": 1799312400000,
+      "kaynakAdi": "TV8, MasterChef Türkiye final sonucu",
+      "kaynakLinki": "https://www.tv8.com.tr",
+      "gorsel": "yemek",
+      "rozet": "kupa",
+      "carpan": [
+        19,
+        18
+      ],
+      "iz": [
+        [
+          0,
+          19,
+          19
+        ],
+        [
+          590,
+          19,
+          18
+        ]
+      ]
+    },
+    {
+      "evet": 24,
+      "gelis": 1798904400000,
+      "kaynakAdi": "Data provided by CoinMarketCap.com",
+      "kaynakLinki": "https://coinmarketcap.com",
+      "id": "r-gorur-ETH-20820-1",
+      "soru": "Ethereum 4 Ocak 21.00’e kadar 1.440 doların altına iner mi?",
+      "aciklama": "Fiyat 5 dakikada bir güncellenir. Güncellenen fiyat hedefteyse ya da altındaysa cevap Evet. Süre bitene kadar öyle olmazsa Hayır. Gerekirse arada ek ölçüm yapılır.",
+      "neyeBakilir": "Kayıtlı CoinMarketCap ölçümleri.",
+      "kategori": "ekonomi",
+      "grup": "kripto",
+      "cizim": "grafik",
+      "sonKatilim": 1799074800000,
+      "sonucZamani": 1799085600000,
+      "ipucu": "Bugün ölçülen en düşük değer 1.472,96 dolar, en yüksek 1.602,59 dolar.",
+      "guncel": 1798917300000,
+      "carpan": [
+        39,
+        12
+      ],
+      "iz": [
+        [
+          0,
+          19,
+          18
+        ],
+        [
+          5,
+          20,
+          17
+        ],
+        [
+          15,
+          34,
+          13
+        ],
+        [
+          30,
+          37,
+          12
+        ],
+        [
+          40,
+          30,
+          13
+        ],
+        [
+          90,
+          33,
+          13
+        ],
+        [
+          105,
+          37,
+          12
+        ],
+        [
+          120,
+          42,
+          12
+        ],
+        [
+          135,
+          49,
+          11
+        ],
+        [
+          155,
+          50,
+          11
+        ],
+        [
+          180,
+          49,
+          11
+        ],
+        [
+          200,
+          39,
+          12
+        ]
+      ],
+      "canli": true,
+      "fiyat": "Şu an: 1.502,03 dolar (22.15)"
+    },
+    {
+      "evet": 32,
+      "gelis": 1798905900000,
+      "kaynakAdi": "Data provided by CoinMarketCap.com",
+      "kaynakLinki": "https://coinmarketcap.com",
+      "id": "r-gorur-BTC-20820-1",
+      "soru": "Bitcoin 4 Ocak 21.00’e kadar 45.900 doların altına iner mi?",
+      "aciklama": "Fiyat 5 dakikada bir güncellenir. Güncellenen fiyat hedefteyse ya da altındaysa cevap Evet. Süre bitene kadar öyle olmazsa Hayır. Gerekirse arada ek ölçüm yapılır.",
+      "neyeBakilir": "Kayıtlı CoinMarketCap ölçümleri.",
+      "kategori": "ekonomi",
+      "grup": "kripto",
+      "cizim": "grafik",
+      "sonKatilim": 1799074800000,
+      "sonucZamani": 1799085600000,
+      "ipucu": "Bugün ölçülen en düşük değer 46.134 dolar, en yüksek 48.771 dolar.",
+      "guncel": 1798917300000,
+      "carpan": [
+        29,
+        14
+      ],
+      "iz": [
+        [
+          0,
+          20,
+          18
+        ],
+        [
+          5,
+          21,
+          17
+        ],
+        [
+          15,
+          18,
+          19
+        ],
+        [
+          30,
+          17,
+          20
+        ],
+        [
+          50,
+          17,
+          21
+        ],
+        [
+          65,
+          20,
+          18
+        ],
+        [
+          80,
+          21,
+          17
+        ],
+        [
+          95,
+          23,
+          16
+        ],
+        [
+          110,
+          28,
+          14
+        ],
+        [
+          125,
+          31,
+          13
+        ],
+        [
+          130,
+          37,
+          12
+        ],
+        [
+          155,
+          33,
+          13
+        ],
+        [
+          175,
+          27,
+          14
+        ],
+        [
+          190,
+          29,
+          14
+        ]
+      ],
+      "canli": true,
+      "fiyat": "Şu an: 47.262 dolar (22.15)"
+    },
+    {
+      "evet": 59,
+      "gelis": 1798911000000,
+      "kaynakAdi": "Wikipedia okunma sayıları",
+      "kaynakLinki": "https://pageviews.wmcloud.org/?project=tr.wikipedia.org",
+      "id": "r-wiki-kultur-0-20820",
+      "soru": "Wikipedia’da 4 Ocak’ta Yeraltı, Eşref Rüya’dan çok okunur mu?",
+      "aciklama": "Türkçe Wikipedia’daki iki sayfanın bir günlük okunma sayısı karşılaştırılır.",
+      "neyeBakilir": "Türkçe Wikipedia’nın 4 Ocak okunma sayıları. Gün, saat 03.00’te başlar.",
+      "kategori": "kultur",
+      "grup": "wiki-dizi",
+      "cizim": "televizyon",
+      "sonKatilim": 1798999200000,
+      "sonucZamani": 1799150400000,
+      "ipucu": "Son 30 günün 22’sinde daha çok okundu.",
+      "carpan": [
+        16,
+        23
+      ],
+      "iz": [
+        [
+          0,
+          16,
+          23
+        ]
+      ]
+    },
+    {
+      "evet": 35,
+      "gelis": 1798911000000,
+      "kaynakAdi": "Wikipedia okunma sayıları",
+      "kaynakLinki": "https://pageviews.wmcloud.org/?project=tr.wikipedia.org",
+      "id": "r-wiki-kultur-1-20820",
+      "soru": "Wikipedia’da 4 Ocak’ta Yüzüklerin Efendisi filmleri, Dune filminden çok okunur mu?",
+      "aciklama": "Türkçe Wikipedia’daki iki sayfanın bir günlük okunma sayısı karşılaştırılır.",
+      "neyeBakilir": "Türkçe Wikipedia’nın 4 Ocak okunma sayıları. Gün, saat 03.00’te başlar.",
+      "kategori": "kultur",
+      "grup": "wiki-film",
+      "cizim": "film",
+      "sonKatilim": 1798999200000,
+      "sonucZamani": 1799150400000,
+      "ipucu": "Son 30 günün 12’sinde daha çok okundu.",
+      "carpan": [
+        27,
+        14
+      ],
+      "iz": [
+        [
+          0,
+          27,
+          14
+        ]
+      ]
+    },
+    {
+      "evet": 38,
+      "gelis": 1798911000000,
+      "kaynakAdi": "Wikipedia okunma sayıları",
+      "kaynakLinki": "https://pageviews.wmcloud.org/?project=tr.wikipedia.org",
+      "id": "r-wiki-kapisma-0-20820",
+      "soru": "Wikipedia’da 4 Ocak’ta Instagram, WhatsApp’tan çok okunur mu?",
+      "aciklama": "Türkçe Wikipedia’daki iki sayfanın bir günlük okunma sayısı karşılaştırılır.",
+      "neyeBakilir": "Türkçe Wikipedia’nın 4 Ocak okunma sayıları. Gün, saat 03.00’te başlar.",
+      "kategori": "kapisma",
+      "grup": "wiki-uygulama",
+      "cizim": "telefon",
+      "sonKatilim": 1798999200000,
+      "sonucZamani": 1799150400000,
+      "ipucu": "Son 30 günün 13’ünde daha çok okundu.",
+      "carpan": [
+        24,
+        15
+      ],
+      "iz": [
+        [
+          0,
+          24,
+          15
+        ]
+      ]
+    }
+  ],
+  "takip": {
+    "r-gorur-euro-20817-1": {
+      "evet": 2,
+      "deger": "54,8226 TL",
+      "uzak": "hedefin 0,3774 TL altında",
+      "an": 1798729200000
+    },
+    "r-gorur-BTC-20818-0": {
+      "evet": 1,
+      "deger": "47.262 dolar",
+      "uzak": "hedefin 5.238 dolar altında",
+      "an": 1798917300000
+    },
+    "r-gorur-dolar-20818-0": {
+      "evet": 31,
+      "deger": "51,8429 TL",
+      "uzak": "hedefin 0,0671 TL altında",
+      "an": 1798729200000
+    },
+    "r-gorur-euro-20818-1": {
+      "evet": 5,
+      "deger": "54,8226 TL",
+      "uzak": "hedefin 0,2774 TL altında",
+      "an": 1798729200000
+    },
+    "r-gorur-PAXG-20819-0": {
+      "evet": 1,
+      "deger": "3.530,55 dolar",
+      "uzak": "hedefin 44,45 dolar altında",
+      "an": 1798917300000
+    },
+    "r-gorur-ETH-20819-0": {
+      "evet": 2,
+      "deger": "1.502,03 dolar",
+      "uzak": "hedefin 167,97 dolar altında",
+      "an": 1798917300000
+    },
+    "r-gorur-BTC-20820-0": {
+      "evet": 35,
+      "deger": "47.262 dolar",
+      "uzak": "hedefin 1.262 dolar üstünde",
+      "an": 1798917300000
+    },
+    "r-gorur-PAXG-20820-0": {
+      "evet": 45,
+      "deger": "3.530,55 dolar",
+      "uzak": "hedefin 24,45 dolar altında",
+      "an": 1798917300000
+    },
+    "r-gorur-ETH-20820-1": {
+      "evet": 23,
+      "deger": "1.502,03 dolar",
+      "uzak": "hedefin 62,03 dolar üstünde",
+      "an": 1798917300000
+    },
+    "r-gorur-BTC-20820-1": {
+      "evet": 32,
+      "deger": "47.262 dolar",
+      "uzak": "hedefin 1.362 dolar üstünde",
+      "an": 1798917300000
+    },
+    "r-hizli-ETH-20820-1335": {
+      "evet": 50,
+      "deger": "1.502,03 dolar",
+      "uzak": "başlangıçla aynı",
+      "an": 1798917300000
+    }
+  },
+  "hizli": [
+    {
+      "evet": 50,
+      "gelis": 1798916400000,
+      "kaynakAdi": "Data provided by CoinMarketCap.com",
+      "kaynakLinki": "https://coinmarketcap.com",
+      "id": "r-hizli-ETH-20820-1335",
+      "anlik": true,
+      "hizli": true,
+      "soru": "Ethereum 22.30’da, 22.15’tekinden yüksek olur mu?",
+      "aciklama": "Tam 22.15 ve 22.30 dakikalarında ölçülen iki fiyat karşılaştırılır. Eşitse cevap Hayır. İki ölçümden biri gelmezse soru iptal olur.",
+      "neyeBakilir": "Kayıtlı CoinMarketCap ölçümleri.",
+      "kategori": "ekonomi",
+      "grup": "kripto",
+      "cizim": "grafik",
+      "sonKatilim": 1798917300000,
+      "sonucZamani": 1798918200000,
+      "guncel": 1798915500000,
+      "carpan": [
+        19,
+        19
+      ],
+      "canli": true,
+      "fiyat": "Başlangıç 22.15: 1.502,03 dolar"
+    },
+    {
+      "evet": 50,
+      "gelis": 1798917300000,
+      "kaynakAdi": "Data provided by CoinMarketCap.com",
+      "kaynakLinki": "https://coinmarketcap.com",
+      "id": "r-hizli-BTC-20820-1350",
+      "anlik": true,
+      "hizli": true,
+      "soru": "Bitcoin 22.45’te, 22.30’dakinden yüksek olur mu?",
+      "aciklama": "Tam 22.30 ve 22.45 dakikalarında ölçülen iki fiyat karşılaştırılır. Eşitse cevap Hayır. İki ölçümden biri gelmezse soru iptal olur.",
+      "neyeBakilir": "Kayıtlı CoinMarketCap ölçümleri.",
+      "kategori": "ekonomi",
+      "grup": "kripto",
+      "cizim": "grafik",
+      "sonKatilim": 1798918200000,
+      "sonucZamani": 1798919100000,
+      "guncel": 1798916400000,
+      "carpan": [
+        19,
+        19
+      ],
+      "canli": true,
+      "fiyat": "Şu an: 47.262 dolar (22.15)"
+    },
+    {
+      "evet": 50,
+      "gelis": 1798918200000,
+      "kaynakAdi": "Data provided by CoinMarketCap.com",
+      "kaynakLinki": "https://coinmarketcap.com",
+      "id": "r-hizli-BTC-20820-1365",
+      "anlik": true,
+      "hizli": true,
+      "soru": "Bitcoin 23.00’te, 22.45’tekinden yüksek olur mu?",
+      "aciklama": "Tam 22.45 ve 23.00 dakikalarında ölçülen iki fiyat karşılaştırılır. Eşitse cevap Hayır. İki ölçümden biri gelmezse soru iptal olur.",
+      "neyeBakilir": "Kayıtlı CoinMarketCap ölçümleri.",
+      "kategori": "ekonomi",
+      "grup": "kripto",
+      "cizim": "grafik",
+      "sonKatilim": 1798919100000,
+      "sonucZamani": 1798920000000,
+      "guncel": 1798917300000,
+      "carpan": [
+        19,
+        19
+      ],
+      "canli": true,
+      "fiyat": "Şu an: 47.262 dolar (22.15)"
+    }
+  ],
+  "sonrakiHizli": 1798918200000,
+  "arsivOncesi": 1798874100000,
+  "sonuclar": {
+    "r-wiki-kultur-0-20812": "hayir",
+    "r-wiki-kultur-1-20812": "evet",
+    "r-wiki-kapisma-0-20812": "hayir",
+    "r-hava-20813": "hayir",
+    "r-gunun-20814-preclb5ew8bb": "iptal",
+    "r-yaris-20814-1080": "hayir",
+    "r-gorur-BTC-20813-0": "evet",
+    "r-gunun-20813-1ex3eqnx92u3r": "hayir",
+    "r-gunun-20813-e6mcwj1tvanwl": "hayir",
+    "r-gunun-20814-jy7f97jyaccv": "evet",
+    "r-gunun-20813-ubqw1j1wcmvvf": "evet",
+    "r-sicak-20815": "evet",
+    "r-gunun-20814-1qml6bv1mrl227": "hayir",
+    "r-gunun-20814-15y94b21t1n9a0": "evet",
+    "r-yaris-20815-720": "evet",
+    "r-kur-dolar-20815": "evet",
+    "r-kur-euro-20815": "hayir",
+    "r-gorur-PAXG-20814-0": "hayir",
+    "r-yaris-20815-1080": "evet",
+    "r-gorur-dolar-20815-0": "evet",
+    "r-gorur-euro-20815-0": "evet",
+    "r-gunun-20815-ktabws1wx5tlg": "evet",
+    "r-gunun-20815-4pnrbtxdm1hn": "evet",
+    "r-gunun-20815-mogsn61n62oyu": "hayir",
+    "r-wiki-kultur-0-20813": "evet",
+    "r-wiki-kultur-1-20813": "hayir",
+    "r-wiki-kapisma-0-20813": "hayir",
+    "r-yaris-20816-720": "hayir",
+    "r-sicak-20816": "evet",
+    "r-gorur-BTC-20816-0": "evet",
+    "r-gorur-ETH-20813-0": "hayir",
+    "r-gorur-BTC-20814-0": "hayir",
+    "r-yaris-20816-1080": "hayir",
+    "r-gorur-euro-20815-1": "evet",
+    "r-gunun-20816-19e9clokw4tz2": "hayir",
+    "r-wiki-kultur-0-20814": "hayir",
+    "r-wiki-kultur-1-20814": "hayir",
+    "r-wiki-kapisma-0-20814": "evet",
+    "r-yaris-20817-720": "evet",
+    "r-gorur-PAXG-20816-0": "evet",
+    "r-gorur-euro-20817-0": "evet",
+    "r-gorur-BTC-20815-0": "hayir",
+    "r-gorur-PAXG-20815-0": "hayir",
+    "r-yaris-20817-1080": "hayir",
+    "r-sicak-20817": "hayir",
+    "r-gunun-20814-oqsn1eoctya2": "hayir",
+    "r-gunun-20815-1d0s27017zga28": "hayir",
+    "r-gorur-ETH-20817-1": "evet",
+    "r-gorur-ETH-20815-0": "evet",
+    "r-gunun-20817-4l29tmvvtu5u": "evet",
+    "r-gunun-20817-427bj7wpu2d": "hayir",
+    "r-gunun-20814-bue5a11jgf1j9": "hayir",
+    "r-gorur-euro-20818-0": "evet",
+    "r-gunun-20813-iv50ljskvd2r": "hayir",
+    "r-gunun-20815-12bvuxb1a0j4s1": "evet",
+    "r-wiki-kultur-0-20815": "hayir",
+    "r-wiki-kultur-1-20815": "evet",
+    "r-wiki-kapisma-0-20815": "evet",
+    "r-yaris-20818-720": "hayir",
+    "r-gorur-hafta-20815": "hayir",
+    "r-gorur-euro-20816-0": "hayir",
+    "r-gorur-dolar-20816-0": "hayir",
+    "r-gorur-dolar-20816-1": "hayir",
+    "r-gorur-BTC-20815-1": "hayir",
+    "r-gorur-ETH-20817-0": "hayir",
+    "r-yaris-20818-1080": "hayir",
+    "r-sicak-20818": "hayir",
+    "r-wiki-kultur-0-20816": "evet",
+    "r-wiki-kultur-1-20816": "hayir",
+    "r-wiki-kapisma-0-20816": "hayir",
+    "r-yaris-20819-720": "evet",
+    "r-gorur-BTC-20816-1": "hayir",
+    "r-gorur-PAXG-20817-0": "hayir",
+    "r-gorur-PAXG-20818-0": "hayir",
+    "r-yaris-20819-1080": "hayir",
+    "r-sicak-20819": "hayir",
+    "r-gunun-20818-1wraei7gbw61t": "evet",
+    "r-gorur-BTC-20818-1": "evet",
+    "r-gorur-ETH-20818-1": "evet",
+    "r-gunun-20815-127t2okf1kvqq": "hayir",
+    "r-gunun-20817-1igtto0t4boim": "hayir",
+    "r-gunun-20817-29snpejzg72e": "evet",
+    "r-gunun-20818-u33mdm1yp62os": "hayir",
+    "r-gunun-20818-1i2qkb29es4r": "evet",
+    "r-gunun-20818-gcc3zn10ri5xz": "evet",
+    "r-gunun-20819-1a38wn21y0pknc": "hayir",
+    "r-sicak-20820": "evet",
+    "r-wiki-kultur-0-20817": "hayir",
+    "r-wiki-kultur-1-20817": "evet",
+    "r-wiki-kapisma-0-20817": "evet",
+    "r-yaris-20820-720": "hayir",
+    "r-gorur-ETH-20820-0": "evet",
+    "r-gorur-ETH-20818-0": "hayir",
+    "r-yaris-20820-1080": "evet",
+    "r-hizli-BTC-20820-600": "evet",
+    "r-hizli-ETH-20820-615": "hayir",
+    "r-hizli-BTC-20820-630": "hayir",
+    "r-hizli-BTC-20820-645": "hayir",
+    "r-hizli-BTC-20820-660": "evet",
+    "r-hizli-BTC-20820-675": "evet",
+    "r-hizli-BTC-20820-690": "hayir",
+    "r-hizli-ETH-20820-705": "evet",
+    "r-hizli-BTC-20820-720": "evet",
+    "r-hizli-BTC-20820-735": "hayir",
+    "r-hizli-BTC-20820-750": "evet",
+    "r-hizli-BTC-20820-765": "hayir",
+    "r-hizli-BTC-20820-780": "evet",
+    "r-hizli-ETH-20820-795": "evet",
+    "r-hizli-BTC-20820-810": "hayir",
+    "r-hizli-BTC-20820-825": "evet",
+    "r-hizli-BTC-20820-840": "hayir",
+    "r-hizli-BTC-20820-855": "evet",
+    "r-hizli-BTC-20820-870": "hayir",
+    "r-hizli-ETH-20820-885": "evet",
+    "r-hizli-BTC-20820-900": "evet",
+    "r-hizli-BTC-20820-915": "hayir",
+    "r-hizli-BTC-20820-930": "hayir",
+    "r-hizli-BTC-20820-945": "hayir",
+    "r-hizli-BTC-20820-960": "hayir",
+    "r-hizli-ETH-20820-975": "evet",
+    "r-hizli-BTC-20820-990": "hayir",
+    "r-hizli-BTC-20820-1005": "hayir",
+    "r-hizli-BTC-20820-1020": "hayir",
+    "r-hizli-BTC-20820-1035": "evet",
+    "r-hizli-BTC-20820-1050": "evet",
+    "r-hizli-ETH-20820-1065": "hayir",
+    "r-hizli-BTC-20820-1080": "evet",
+    "r-hizli-BTC-20820-1095": "hayir",
+    "r-hizli-BTC-20820-1110": "hayir",
+    "r-hizli-BTC-20820-1125": "evet",
+    "r-hizli-BTC-20820-1140": "evet",
+    "r-hizli-ETH-20820-1155": "hayir",
+    "r-hizli-BTC-20820-1170": "hayir",
+    "r-hizli-BTC-20820-1185": "hayir",
+    "r-hizli-BTC-20820-1200": "evet",
+    "r-hizli-BTC-20820-1215": "evet",
+    "r-hizli-BTC-20820-1230": "evet",
+    "r-hizli-ETH-20820-1245": "evet",
+    "r-hizli-BTC-20820-1260": "evet",
+    "r-hizli-BTC-20820-1275": "hayir",
+    "r-hizli-BTC-20820-1290": "hayir",
+    "r-hizli-BTC-20820-1305": "hayir",
+    "r-hizli-BTC-20820-1320": "evet",
+    "r-gunun-20818-19gf21o1axd7tc": "evet"
+  },
+  "notlar": {
+    "r-yaris-20814-1080": "Dogecoin %0,92 arttı, Pepe %1,13 arttı",
+    "r-gorur-BTC-20813-0": "27 Aralık 21.20 ölçümü: 50.279 dolar",
+    "r-sicak-20815": "11.50 ölçümü: 22 km/s",
+    "r-yaris-20815-720": "Dogecoin %0,21 arttı, Pepe %1,12 düştü",
+    "r-gorur-PAXG-20814-0": "En yüksek ölçüm: 3.627,35 dolar",
+    "r-yaris-20815-1080": "Dogecoin değişmedi, Pepe %0,72 düştü",
+    "r-gorur-dolar-20815-0": "29 Aralık 09.15 ölçümü: 51,6837 TL",
+    "r-gorur-euro-20815-0": "29 Aralık 11.00 ölçümü: 55,0894 TL",
+    "r-yaris-20816-720": "Dogecoin %1,46 düştü, Pepe %0,01 arttı",
+    "r-sicak-20816": "16.37 ölçümü: yağmur var",
+    "r-gorur-BTC-20816-0": "29 Aralık 18.25 ölçümü: 47.972 dolar",
+    "r-gorur-ETH-20813-0": "En yüksek ölçüm: 1.608,88 dolar",
+    "r-gorur-BTC-20814-0": "En yüksek ölçüm: 50.279 dolar",
+    "r-yaris-20816-1080": "Dogecoin %0,81 düştü, Pepe %0,72 düştü",
+    "r-gorur-euro-20815-1": "30 Aralık 09.00 ölçümü: 54,9695 TL",
+    "r-yaris-20817-720": "Dogecoin %0,06 düştü, Pepe %0,44 düştü",
+    "r-gorur-PAXG-20816-0": "30 Aralık 16.10 ölçümü: 3.509,16 dolar",
+    "r-gorur-euro-20817-0": "30 Aralık 16.15 ölçümü: 54,7883 TL",
+    "r-gorur-BTC-20815-0": "En düşük ölçüm: 47.683 dolar",
+    "r-gorur-PAXG-20815-0": "En yüksek ölçüm: 3.597,14 dolar",
+    "r-yaris-20817-1080": "Dogecoin %1,98 düştü, Pepe %1,56 düştü",
+    "r-sicak-20817": "En yüksek ölçüm: 16 derece",
+    "r-gorur-ETH-20817-1": "31 Aralık 02.50 ölçümü: 1.595,20 dolar",
+    "r-gorur-ETH-20815-0": "31 Aralık 03.25 ölçümü: 1.603,73 dolar",
+    "r-gorur-euro-20818-0": "31 Aralık 13.00 ölçümü: 54,9662 TL",
+    "r-yaris-20818-720": "Dogecoin %0,43 düştü, Pepe %0,08 düştü",
+    "r-gorur-hafta-20815": "En yüksek ölçüm: 51,8538 TL",
+    "r-gorur-euro-20816-0": "En yüksek ölçüm: 55,2547 TL",
+    "r-gorur-dolar-20816-0": "En yüksek ölçüm: 51,8538 TL",
+    "r-gorur-dolar-20816-1": "En yüksek ölçüm: 51,8538 TL",
+    "r-gorur-BTC-20815-1": "En düşük ölçüm: 47.683 dolar",
+    "r-gorur-ETH-20817-0": "En düşük ölçüm: 1.538,09 dolar",
+    "r-yaris-20818-1080": "Dogecoin %2,90 düştü, Pepe %1,90 düştü",
+    "r-sicak-20818": "En yüksek ölçüm: 11 km/s",
+    "r-yaris-20819-720": "Dogecoin %0,45 arttı, Pepe %0,69 düştü",
+    "r-gorur-BTC-20816-1": "En düşük ölçüm: 47.683 dolar",
+    "r-gorur-PAXG-20817-0": "En düşük ölçüm: 3.499,86 dolar",
+    "r-gorur-PAXG-20818-0": "En yüksek ölçüm: 3.567,45 dolar",
+    "r-yaris-20819-1080": "Dogecoin %0,26 arttı, Pepe %0,68 arttı",
+    "r-sicak-20819": "Hiçbir ölçümde yağmur yok",
+    "r-gorur-BTC-20818-1": "2 Ocak 00.20 ölçümü: 47.984 dolar",
+    "r-gorur-ETH-20818-1": "2 Ocak 03.15 ölçümü: 1.533,99 dolar",
+    "r-sicak-20820": "14.20 ölçümü: 9 derece",
+    "r-yaris-20820-720": "Dogecoin %0,15 arttı, Pepe %2,08 arttı",
+    "r-gorur-ETH-20820-0": "2 Ocak 18.30 ölçümü: 1.489,74 dolar",
+    "r-gorur-ETH-20818-0": "En yüksek ölçüm: 1.652,64 dolar",
+    "r-yaris-20820-1080": "Dogecoin %0,83 arttı, Pepe %0,51 arttı",
+    "r-hizli-BTC-20820-600": "10.00: 46.884, 10.15: 46.935",
+    "r-hizli-ETH-20820-615": "10.15: 1.526,33, 10.30: 1.525,78",
+    "r-hizli-BTC-20820-630": "10.30: 46.910, 10.45: 46.797",
+    "r-hizli-BTC-20820-645": "10.45: 46.797, 11.00: 46.705",
+    "r-hizli-BTC-20820-660": "11.00: 46.705, 11.15: 46.808",
+    "r-hizli-BTC-20820-675": "11.15: 46.808, 11.30: 46.863",
+    "r-hizli-BTC-20820-690": "11.30: 46.863, 11.45: 46.794",
+    "r-hizli-ETH-20820-705": "11.45: 1.520,00, 12.00: 1.521,54",
+    "r-hizli-BTC-20820-720": "12.00: 46.883, 12.15: 46.954",
+    "r-hizli-BTC-20820-735": "12.15: 46.954, 12.30: 46.946",
+    "r-hizli-BTC-20820-750": "12.30: 46.946, 12.45: 46.982",
+    "r-hizli-BTC-20820-765": "12.45: 46.982, 13.00: 46.872",
+    "r-hizli-BTC-20820-780": "13.00: 46.872, 13.15: 46.995",
+    "r-hizli-ETH-20820-795": "13.15: 1.523,21, 13.30: 1.527,19",
+    "r-hizli-BTC-20820-810": "13.30: 47.182, 13.45: 47.101",
+    "r-hizli-BTC-20820-825": "13.45: 47.101, 14.00: 47.138",
+    "r-hizli-BTC-20820-840": "14.00: 47.138, 14.15: 47.098",
+    "r-hizli-BTC-20820-855": "14.15: 47.098, 14.30: 47.177",
+    "r-hizli-BTC-20820-870": "14.30: 47.177, 14.45: 47.089",
+    "r-hizli-ETH-20820-885": "14.45: 1.528,07, 15.00: 1.530,18",
+    "r-hizli-BTC-20820-900": "15.00: 47.112, 15.15: 47.146",
+    "r-hizli-BTC-20820-915": "15.15: 47.146, 15.30: 46.992",
+    "r-hizli-BTC-20820-930": "15.30: 46.992, 15.45: 46.946",
+    "r-hizli-BTC-20820-945": "15.45: 46.946, 16.00: 46.946",
+    "r-hizli-BTC-20820-960": "16.00: 46.946, 16.15: 46.912",
+    "r-hizli-ETH-20820-975": "16.15: 1.523,99, 16.30: 1.528,95",
+    "r-hizli-BTC-20820-990": "16.30: 47.046, 16.45: 47.035",
+    "r-hizli-BTC-20820-1005": "16.45: 47.035, 17.00: 46.854",
+    "r-hizli-BTC-20820-1020": "17.00: 46.854, 17.15: 46.651",
+    "r-hizli-BTC-20820-1035": "17.15: 46.651, 17.30: 46.742",
+    "r-hizli-BTC-20820-1050": "17.30: 46.742, 17.45: 46.770",
+    "r-hizli-ETH-20820-1065": "17.45: 1.509,04, 18.00: 1.503,88",
+    "r-hizli-BTC-20820-1080": "18.00: 46.627, 18.15: 46.680",
+    "r-hizli-BTC-20820-1095": "18.15: 46.680, 18.30: 46.452",
+    "r-hizli-BTC-20820-1110": "18.30: 46.452, 18.45: 46.272",
+    "r-hizli-BTC-20820-1125": "18.45: 46.272, 19.00: 46.872",
+    "r-hizli-BTC-20820-1140": "19.00: 46.872, 19.15: 46.905",
+    "r-hizli-ETH-20820-1155": "19.15: 1.498,39, 19.30: 1.493,06",
+    "r-hizli-BTC-20820-1170": "19.30: 46.840, 19.45: 46.755",
+    "r-hizli-BTC-20820-1185": "19.45: 46.755, 20.00: 46.694",
+    "r-hizli-BTC-20820-1200": "20.00: 46.694, 20.15: 46.905",
+    "r-hizli-BTC-20820-1215": "20.15: 46.905, 20.30: 46.941",
+    "r-hizli-BTC-20820-1230": "20.30: 46.941, 20.45: 47.023",
+    "r-hizli-ETH-20820-1245": "20.45: 1.502,65, 21.00: 1.507,78",
+    "r-hizli-BTC-20820-1260": "21.00: 47.181, 21.15: 47.530",
+    "r-hizli-BTC-20820-1275": "21.15: 47.530, 21.30: 47.493",
+    "r-hizli-BTC-20820-1290": "21.30: 47.493, 21.45: 47.387",
+    "r-hizli-BTC-20820-1305": "21.45: 47.387, 22.00: 47.195",
+    "r-hizli-BTC-20820-1320": "22.00: 47.195, 22.15: 47.262"
+  },
+  "katilim": true
+}
