@@ -106,7 +106,7 @@ Sonuç zamanı: 02.01.2027 12.00
 Kaynak: Petrol Ofisi güncel akaryakıt fiyatları
 Bağlantı: https://www.petrolofisi.com.tr/akaryakit-fiyatlari
 Zamanla azalsın: Evet
-Sonuç:
+Sonuç: Hayır
 
 Gün: 29.12.2026
 Yer: En üstte
@@ -137,7 +137,7 @@ Yer: Kategoride
 Soru: Aralık ayı enflasyonu yüzde 0,70'i geçer mi?
 Açıklama: TÜİK'in 4 Ocak'ta açıklayacağı aylık tüketici fiyat artışına bakılır. Piyasanın beklentisi yüzde 0,69.
 Kategori: Ekonomi
-Evet ihtimali: 50
+Evet ihtimali: 65
 Son cevap: 03.01.2027 22.00
 Sonuç zamanı: 04.01.2027 11.00
 Kaynak: TÜİK Tüketici Fiyat Endeksi bülteni
@@ -154,7 +154,7 @@ Son cevap: 31.12.2026 20.00
 Sonuç zamanı: 02.01.2027 14.00
 Kaynak: Box Office Türkiye, 31 Aralık 20+ABC1 reyting haberi
 Bağlantı: https://boxofficeturkiye.com
-Sonuç:
+Sonuç: Evet
 
 Gün: 27.12.2026
 Yer: Kategoride
@@ -271,7 +271,7 @@ Son cevap: 01.01.2027 20.00
 Sonuç zamanı: 02.01.2027 14.00
 Kaynak: Box Office Türkiye, 1 Ocak 20+ABC1 reyting haberi
 Bağlantı: https://boxofficeturkiye.com
-Sonuç:
+Sonuç: Hayır
 
 Gün: 30.12.2026
 Yer: Kategoride
@@ -285,7 +285,7 @@ Son cevap: 01.01.2027 20.00
 Sonuç zamanı: 02.01.2027 14.00
 Kaynak: Box Office Türkiye, 1 Ocak 20+ABC1 reyting haberi
 Bağlantı: https://boxofficeturkiye.com
-Sonuç:
+Sonuç: Evet
 
 Gün: 30.12.2026
 Yer: Kategoride
@@ -327,7 +327,7 @@ Son cevap: 31.12.2026 20.00
 Sonuç zamanı: 02.01.2027 14.00
 Kaynak: Box Office Türkiye, 31 Aralık 20+ABC1 reyting haberi
 Bağlantı: https://boxofficeturkiye.com
-Sonuç:
+Sonuç: Evet
 
 Gün: 31.12.2026
 Yer: Kategoride
@@ -383,7 +383,7 @@ Son cevap: 01.01.2027 16.00
 Sonuç zamanı: 02.01.2027 12.00
 Kaynak: Top 50 Türkiye, 2 Ocak listesi
 Bağlantı: https://top50turkiye.com/turkiye/2027-01-02
-Sonuç:
+Sonuç: Hayır
 
 Gün: 31.12.2026
 Yer: Kategoride
@@ -426,7 +426,7 @@ Son cevap: 02.01.2027 04.00
 Sonuç zamanı: 02.01.2027 12.00
 Kaynak: NBA resmî maç istatistikleri
 Bağlantı: https://www.nba.com
-Sonuç:
+Sonuç: Hayır
 
 Gün: 01.01.2027
 Yer: Kategoride
